@@ -1,0 +1,103 @@
+
+<!doctype html>
+
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formularios</title>
+    <link rel="stylesheet" href="css/estilos-dos.css" />
+  </head>
+  
+  <body>
+    <header>
+            <h1>Lección 3: formularios</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="Clase-uno.html">Etiquetas HTML</a>
+            <a href="Clase-dos.html">Imágenes</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <p>Un formulario es lo que usas para iniciar sesión, buscar o registrarte. Se escribe con <strong>&lt;form&gt;</strong> y dentro van los campos.</p>
+                <img src="Imagenes/C3/Etiquetas-uno.png" alt="Lista de etiquetas empleadas en la clase tres">
+            <p>Etiqueta extra por implementar.</p>
+                <img src="Imagenes/C3/Etiqueta-extra.png" alt="Etiqueta de agrupación">
+            <p>El atributo type de <strong>&lt;input&gt;</strong> cambia qué tipo de campo es:</p>
+                <img src="Imagenes/C3/Atributos-uno.png" alt="Atributos principales empleados en la clase tres">
+            <p>Otros atributos empleados en la construción del formulario presente</p>
+                <img src="Imagenes/C3/Atributos-dos.png" alt="Atributos adicionales empleados en la clase tres">
+            <p><strong>Type</strong> presentes dentro de un formulario</p>
+                <img src="Imagenes/C3/Type.png" alt="Lista de type en un formulario">
+        </section>
+
+        <section>
+            <h3>Aplicación de un formulario</h3>
+            <form>
+                <p>
+                    <label for="nombre"><strong>Nombre:</strong></label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Nombre completo" required />
+                </p>
+
+                <p>
+                    <label for="edad"><strong>Edad:</strong></label>
+                    <input type="number" name="edad" id="edad" min="1" max="120">
+                </p>
+
+                <p>
+                    <label for="departamento"><strong>Departamento:</strong></label>
+                    <select name="departamento" id="departamento">
+                        <option value=""></option>
+                        <option value="Córdoba">Córdoba</option>
+                        <option value="Antioquia">Antioquia</option>
+                        <option value="Otro">Otro</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="correo"><strong>Correo:</strong></label>
+                    <input type="email" id="correo" name="correo" placeholder="tu@correo.extensión" required />
+                </p>
+
+                <p>
+                    <label for="password-inicial"><strong>Contraseña:</strong></label>
+                    <input type="password" name="password-inicial" id="password-inicial">
+                </p>
+
+                <p>
+                    <label for="password-verificar"><strong>Verificar contraseña:</strong></label>
+                    <input type="password" name="password-verificar" id="password-verificar">
+                </p>
+
+                <p>
+                    <label for="seguridad"><strong>Pregunta de seguridad:</strong></label>
+                    <select name="seguridad" id="seguridad">
+                        <option value=""></option>
+                        <option value="mamá">¿Cuál es el nombre completo de tu madre?</option>
+                        <option value="escuela">¿En que institución estudiaste la primaria?</option>
+                    </select>
+                    <p><strong>Respuesta</strong></p>
+                    <label for="respuesta"></label>
+                    <textarea name="respuesta" id="respuesta" rows="2" cols="30"></textarea>
+                </p>
+
+                <p>
+                    <label for="Terminos"><strong>Acepto términos y condiciones</strong></label>
+                    <input type="checkbox" name="Terminos" id="Terminos">
+                </p>
+
+                <p>
+                    <button>Registrarse</button>
+                </p>
+            </form>
+            
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>Fin de la clase tres.</strong></p>
+    </footer>
+  </body>
+</html>

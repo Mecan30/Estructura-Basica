@@ -36,7 +36,7 @@ li::marker {
 }
 
 /* Selecciona solo las listas <ol> y <ul> que estén dentro de un <li> */
-li ol, ul {
+li ol, li ul {
   margin-top: 12px;     /* Espacio arriba (separa del <code>) */
   margin-bottom: 16px;  /* Espacio abajo (separa del siguiente <li>) */
 }
