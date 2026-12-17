@@ -1,0 +1,47 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+}
+
+h1 {
+  color: blue;
+}
+
+/* Para el futuro */
+pre {
+  width: fit-content;        /* Ajusta el ancho de la caja solo al texto */
+  max-width: 100%;           /* Evita que se salga de la pantalla en celulares */
+  background-color: #1e1e1e;
+  color: #d4d4d4;
+  padding: 16px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+code {
+  background-color: #1e1e1e;
+  color: #d4d4d4;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: Consolas, "Courier New", monospace;
+}
+
+/* Numeración o viñeta en negrilla */
+li::marker {
+  font-weight: bold;
+}
+
+/* Selecciona solo las listas <ol> y <ul> que estén dentro de un <li> */
+li ol, ul {
+  margin-top: 12px;     /* Espacio arriba (separa del <code>) */
+  margin-bottom: 16px;  /* Espacio abajo (separa del siguiente <li>) */
+}
+
+strong{
+  color: red;
+}
+
