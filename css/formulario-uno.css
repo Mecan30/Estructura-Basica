@@ -1,0 +1,23 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+}
+
+h1 {
+  color: #1d4e89;
+}
+
+label {
+  color: #333333;
+}
+
+input, textarea, select {
+  border-radius: 8px;
+}
+
+button {
+  background-color: seagreen;
+  color: white;
+  border-radius: 8px;
+}
