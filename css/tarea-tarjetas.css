@@ -1,0 +1,102 @@
+
+div {
+    padding-top: 10px;
+}
+
+/* ---------- Tarjeta ---------- */
+
+.tarjeta {
+    width: 250px;
+    padding: 10px;
+    background-color: white;
+    border-radius: 16px;
+    border-color: black;
+    border-style: solid;
+    border-width: 2px;
+}
+
+.tarjeta img {
+    width: 250px;
+    border-radius: 16px;
+}
+
+.tarjeta-titulo {
+    color: brown;
+    text-align: center;
+}
+
+.tarjeta-texto {
+    font-weight: bold;
+}
+
+.boton {
+    background-color: aquamarine;
+    padding: 5px;
+    border-radius: 8px;
+    text-decoration: none;
+    border-color: black;
+    border-width: 1px;
+    border-style: solid;
+}
+
+/* ---------- Tarjeta Secundaria ---------- */
+
+.Secundaria {
+    background-color: gold;
+    border-style: dashed;
+}
+
+.Secundaria .tarjeta-titulo {
+    font-size: small;
+}
+
+.Secundaria .boton {
+    font-style: oblique;
+}
+
+/* ---------- Tarjeta Terciaria ---------- */
+
+.Terciaria {
+    background-color: aqua;
+    text-align: center;
+    border-style: dotted;
+}
+
+/* ---------- Tarjeta Cuaternaria ---------- */
+
+.Cuaternaria {
+    background-color: palegreen;
+    border-style: ridge;
+    border-width: 10px;
+    border-color: rgb(126, 192, 126);
+    text-align: center;
+}
+
+.Cuaternaria .tarjeta-texto {
+    border-color: black;
+    border-width: 0.5px;
+    border-style: solid;
+    border-radius: 8px;
+    background-color: azure;
+    cursor: pointer;
+    padding: 1px;
+}
+
+.Cuaternaria .boton {
+    border-style: double;
+    text-transform: lowercase;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+/* ---------- Tarjeta Quinaria ---------- */
+
+.Quinaria {
+    background-color: violet;
+    text-align: end;
+}
+
+.Quinaria .tarjeta-texto {
+    text-transform: uppercase;
+    text-align: start;
+}

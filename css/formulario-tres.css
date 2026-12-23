@@ -9,15 +9,15 @@ h1 {
 }
 
 label {
-  color: #12e269;
+  color: white;
 }
 
 input, textarea, select {
-  border-radius: 8px;
+  border-radius: 20px;
 }
 
 button {
-  background-color: seagreen;
+  background-color: rgb(139, 72, 46);
   color: white;
   border-radius: 8px;
 }

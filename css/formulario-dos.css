@@ -9,11 +9,11 @@ h1 {
 }
 
 label {
-  color: #e70b0b;
+  color: #2a1a4a;
 }
 
 input, textarea, select {
-  border-radius: 5px;
+  border-radius: 0px;
 }
 
 button {
