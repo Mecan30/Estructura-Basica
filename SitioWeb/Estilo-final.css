@@ -1,0 +1,68 @@
+
+/*----- Body -----*/
+
+body {
+  background-color: beige;
+}
+
+/*----- Header -----*/
+
+header {
+  background-color: brown;
+  border-style: double;
+  border-width: 6px;
+  padding: 6px;
+}
+
+header h2 {
+  text-align: center;
+  margin-top: 4px;
+}
+
+header ul {
+  list-style: none; /* Quita los puntos, viñetas o guiones */
+  padding: 0;       /* Elimina el espacio vacío de la izquierda donde iban las viñetas */
+  margin: 0;        /* Quita el espacio extra arriba y abajo */
+}
+
+a {
+  padding: 4px;
+  background-color: aqua;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+/*----- Main -----*/
+
+section {
+  background-color: rgb(235, 193, 102);
+  border-style: groove;
+  margin-top: 3px;
+}
+
+section h3 {
+  text-align: center;
+  margin-top: 10px;
+}
+
+img {
+  width: 480px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+
+/*----- Footer -----*/
+
+footer {
+  background-color: brown;
+  border-style: double;
+  border-width: 6px;
+  padding: 6px;
+  margin-top: 3px;
+}
+
+footer h2, footer p {
+  margin: 0;
+  color: white;
+}

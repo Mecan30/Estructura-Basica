@@ -1,0 +1,302 @@
+
+/*----- Etiquetas -----*/
+
+code {
+  background-color: #1e1e1e;
+  color: #d4d4d4;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: Consolas, "Courier New", monospace;
+}
+
+/* Numeración o viñeta en negrilla */
+li::marker {
+  font-weight: bold;
+}
+
+/* Selecciona solo las listas <ol> y <ul> que estén dentro de un <li> */
+li ol, li ul {
+  margin-top: 12px;     /* Espacio arriba (separa del <code>) */
+  margin-bottom: 16px;  /* Espacio abajo (separa del siguiente <li>) */
+}
+
+strong{
+  color: red;
+}
+
+/*----- Imágenes -----*/
+
+.imagenes img {
+  margin-bottom: 0;
+  
+}
+
+.imagenes p {
+  margin-top: 0;
+}
+
+.imagenes h4 {
+  margin-bottom: 10px;
+}
+
+/*----- Formularios -----*/
+
+button {
+  margin-bottom: 10px;
+}
+
+.formularios h4 {
+  margin-bottom: 1px;
+}
+
+/*------ Formulario uno -----*/
+
+section .formulario-uno {
+  background-color: white;
+}
+
+.formulario-uno h1 {
+  color: #1d4e89;
+}
+
+.formulario-uno strong {
+  color: #333333;
+}
+
+.formulario-uno input {
+  border-radius: 8px;
+}
+
+.formulario-uno button {
+  background-color: seagreen;
+  color: white;
+  border-radius: 8px;
+}
+
+/*------ Formulario dos -----*/
+
+section .formulario-dos {
+  background-color: #8ab18c;
+}
+
+.formulario-dos h1 {
+  color: #0a52aa;
+}
+
+.formulario-dos strong {
+  color: #2a1a4a;
+}
+
+.formulario-dos input {
+  border-radius: 0px;
+}
+
+.formulario-dos button {
+  background-color: rgb(152, 48, 194);
+  color: white;
+  border-radius: 8px;
+}
+
+/*------ Formulario tres -----*/
+
+section .formulario-tres {
+  background-color: #5d84aa;
+}
+
+.formulario-tres h1 {
+  color: #c41515;
+}
+
+.formulario-tres strong {
+  color: white;
+}
+
+.formulario-tres input {
+  border-radius: 20px;
+}
+
+.formulario-tres button {
+  background-color: rgb(139, 72, 46);
+  color: white;
+  border-radius: 8px;
+}
+
+/*----- Tarjetas -----*/
+
+div {
+  font-family: Arial, sans-serif;
+  padding-bottom: 10px;
+}
+
+/*----- Tarjeta base -----*/
+
+.tarjeta {
+  width: 260px;
+  padding: 16px;
+  border: 1px solid #c9d3de;
+  border-radius: 12px;
+  background-color: white;
+}
+
+.tarjeta h2 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.tarjeta img {
+  width: 260px;
+  border-radius: 8px;
+}
+
+.tarjeta-titulo {
+  color: #1d4e89;
+  font-size: 22px;
+}
+
+.tarjeta-texto {
+  color: #444444;
+  line-height: 1.5;
+  margin-top: 0;
+}
+
+.boton {
+  padding: 8px 14px;
+  background-color: #1d4e89;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+/*----- Variantes (siempre debajo de la base) -----*/
+
+.destacada {
+  background-color: #fff4d6;
+  border: 2px solid goldenrod;
+}
+
+.destacada .tarjeta-titulo {
+  color: #8a5a00;
+  text-transform: uppercase;
+}
+
+.oscura {
+  background-color: #1e1e2f;
+  border: 1px solid #1e1e2f;
+  text-align: center;
+}
+
+.oscura .tarjeta-titulo {
+  color: #ffd166;
+}
+
+.oscura .tarjeta-texto {
+  color: #d9d9e3;
+}
+
+.oscura .boton {
+  background-color: #ffd166;
+  color: #1e1e2f;
+}
+
+/*----- Actividad Práctica (Tarjetas) -----*/
+
+/*----- Tarjeta -----*/
+
+.practica .tarjeta {
+  width: 260px;
+  padding: 10px;
+  background-color: white;
+  border-radius: 16px;
+  border-color: black;
+  border-style: solid;
+  border-width: 2px;
+}
+
+.practica .tarjeta img {
+  border-radius: 16px;
+}
+
+.practica .tarjeta .tarjeta-titulo {
+  color: brown;
+  text-align: center;
+}
+
+.practica .tarjeta .tarjeta-texto {
+  font-weight: bold;
+}
+
+.practica .tarjeta .boton {
+  background-color: aquamarine;
+  padding: 5px;
+  border-radius: 8px;
+  text-decoration: none;
+  border-color: black;
+  border-width: 1px;
+  border-style: solid;
+}
+
+/*----- Tarjeta Secundaria -----*/
+
+.practica .secundaria {
+  background-color: gold;
+  border-style: dashed;
+  border-color: black;
+}
+
+.secundaria .tarjeta-titulo {
+  font-size: small;
+}
+
+.secundaria .boton {
+  font-style: oblique;
+}
+
+/*----- Tarjeta Terciaria -----*/
+
+.practica .terciaria {
+  background-color: aqua;
+  text-align: center;
+  border-style: dotted;
+}
+
+/*----- Tarjeta Cuaternaria -----*/
+
+.practica .cuaternaria {
+  background-color: palegreen;
+  border-style: ridge;
+  border-width: 3px;
+  border-color: rgb(126, 192, 126);
+  text-align: center;
+}
+
+.cuaternaria .tarjeta-texto {
+  border-color: black;
+  border-width: 0.5px;
+  border-style: solid;
+  border-radius: 8px;
+  background-color: azure;
+  cursor: pointer;
+  padding: 1px;
+}
+
+.cuaternaria .boton {
+  border-style: double;
+  text-transform: lowercase;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+/*----- Tarjeta Quinaria -----*/
+
+.practica .quinaria {
+  background-color: violet;
+  text-align: end;
+}
+
+.quinaria .tarjeta-texto {
+  text-transform: uppercase;
+  text-align: start;
+}
+

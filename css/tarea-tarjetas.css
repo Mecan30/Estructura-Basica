@@ -41,22 +41,22 @@ div {
 
 /* ---------- Tarjeta Secundaria ---------- */
 
-.Secundaria {
+.secundaria {
     background-color: gold;
     border-style: dashed;
 }
 
-.Secundaria .tarjeta-titulo {
+.secundaria .tarjeta-titulo {
     font-size: small;
 }
 
-.Secundaria .boton {
+.secundaria .boton {
     font-style: oblique;
 }
 
 /* ---------- Tarjeta Terciaria ---------- */
 
-.Terciaria {
+.terciaria {
     background-color: aqua;
     text-align: center;
     border-style: dotted;
@@ -64,7 +64,7 @@ div {
 
 /* ---------- Tarjeta Cuaternaria ---------- */
 
-.Cuaternaria {
+.cuaternaria {
     background-color: palegreen;
     border-style: ridge;
     border-width: 10px;
@@ -72,7 +72,7 @@ div {
     text-align: center;
 }
 
-.Cuaternaria .tarjeta-texto {
+.cuaternaria .tarjeta-texto {
     border-color: black;
     border-width: 0.5px;
     border-style: solid;
@@ -82,7 +82,7 @@ div {
     padding: 1px;
 }
 
-.Cuaternaria .boton {
+.cuaternaria .boton {
     border-style: double;
     text-transform: lowercase;
     padding-left: 50px;
@@ -91,12 +91,12 @@ div {
 
 /* ---------- Tarjeta Quinaria ---------- */
 
-.Quinaria {
+.quinaria {
     background-color: violet;
     text-align: end;
 }
 
-.Quinaria .tarjeta-texto {
+.quinaria .tarjeta-texto {
     text-transform: uppercase;
     text-align: start;
 }
