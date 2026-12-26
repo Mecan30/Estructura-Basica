@@ -5,28 +5,28 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bilioteca</title>
+    <title>Biblioteca</title>
     <link rel="stylesheet" href="Estilo-final.css">
-    <link rel="stylesheet" href="/SitioWeb/Lecciones/Lecciones.css">
+    <link rel="stylesheet" href="Lecciones/Lecciones.css">
   </head>
 
   <body>
     <header>
       <h2>Biblioteca</h2>
         <nav>
-          <a href="">Caja</a>
-          <a href="">Dimensión</a>
-          <a href="">Flexbox</a>
-          <a href="">Grid</a>
-          <a href="">Sombras</a>
-          <a href="">Responsive</a>
-          <a href="">Variables</a>
-          <a href="/SitioWeb/Principal.html">Volver</a>
+          <a href="#modelo-caja">Caja</a>
+          <a href="#dimension">Dimensión</a>
+          <a href="#flexbox">Flexbox</a>
+          <a href="#grid">Grid</a>
+          <a href="#variados">Variados</a>
+          <a href="#responsive">Responsive</a>
+          <a href="#variables">Variables</a>
+          <a href="Principal.html">Volver</a>
         </nav>
     </header>
 
     <main>
-      <section>
+      <section id="modelo-caja">
           <h3>Modelo de caja</h3>
 
             <p>Todo elemento es una caja con cuatro capas. Imagina un cuadro en una galería.
@@ -34,18 +34,18 @@
             el marco es el borde (border) y el espacio libre en la pared hasta el siguiente cuadro es el margin.
             Es el mismo ejemplo en código:</p>
           
-              <img src="/Imagenes/Biblioteca/ModeloCaja/Cuadro.png" alt="Estructura HTML y CSS">
+              <img src="../Imagenes/Biblioteca/ModeloCaja/Cuadro.png" alt="Estructura HTML y CSS">
 
             <h4>Contenido de cada capa</h4>
-              <img src="/Imagenes/Biblioteca/ModeloCaja/Tabla.png" alt="Tabla sobre la ubicación y color de cada capa">
+              <img src="../Imagenes/Biblioteca/ModeloCaja/Tabla.png" alt="Tabla sobre la ubicación y color de cada capa">
 
             <h4>Escribir los cuatro lados</h4>
-              <img src="/Imagenes/Biblioteca/ModeloCaja/Margin.png" alt="Código CSS para escribir margin y padding">
+              <img src="../Imagenes/Biblioteca/ModeloCaja/Margin.png" alt="Código CSS para escribir margin y padding">
 
             <h4>Elementos de bloque y en línea</h4>
-              <img src="/Imagenes/Biblioteca/ModeloCaja/Bloques-lineas.png" alt="Tabla descriptiva de etiqueatas en bloque y en línea">
+              <img src="../Imagenes/Biblioteca/ModeloCaja/Bloques-lineas.png" alt="Tabla descriptiva de etiquetas en bloque y en línea">
 
-            <section class="Clase-cinco">
+            <section class="clase-cinco">
               <h3>Lección 5</h3>
 
                 <h4>1. Las cuatro capas</h4>
@@ -53,21 +53,13 @@
 
                 <h4>2. Padding y margin</h4>
                   
-                  <!--
-                      Aquí hay un padding-bottom aplicado de 10 px ya que lo había aplicado antes para las tarjetas
-                      y no quise hacer las modificaciones en el CSS al crear una clase en el HTML para generar las distinciones.
-                  -->
                   <div class="caja">Caja A: solo contenido</div>
-
-                  <!-- Apliqué el <br> para generar el salto de línea -->
-                  <br>
 
                   <div class="caja con-padding">Caja B: con padding</div>
                   <div class="caja con-todo">Caja C: padding, borde y margin</div>
 
                 <h4>3. Con y sin border-box</h4>
                   <div class="ancho">Ancho por defecto (content-box)</div>
-                  <br>
                   <div class="ancho medido">Con border-box</div>
 
                 <h4>4.1 En línea</h4>
@@ -83,31 +75,99 @@
                   <p>Texto de abajo para probar el espacio</p>
 
                 <h4>5. Demostración del uso de la herramienta de desarrollo (F12)</h4>
-                  <img src="/Imagenes/Biblioteca/ModeloCaja/Codigo-F12.png" alt="Aplicación de la herramienta de desarrollo">
+                  <img src="../Imagenes/Biblioteca/ModeloCaja/Codigo-F12.png" alt="Aplicación de la herramienta de desarrollo">
             </section>
 
-            <section class="Tarea-cinco">
+            <section class="tarea-cinco">
               <h3>Tarea 5</h3>
 
                   <article class="tarjeta">
                       <h2 class="tarjeta-titulo">Tarjeta Principal</h2>
-                      <img src="/Imagenes/C4/Tarea/1.jpg" alt="Gato atrapado">
+                      <img src="../Imagenes/C4/Tarea/1.jpg" alt="Gato atrapado">
                       <p class="tarjeta-texto">Descripción de la tarjeta principal</p>
-                      <a class="boton" href="/Clase-dos.html">Ver más</a>
+                      <a class="boton" href="../Clase-dos.html">Ver más</a>
                   </article>
 
                   <article class="tarjeta secundaria">
                       <h2 class="tarjeta-titulo">Tarjeta Secundaria</h2>
-                      <img src="/Imagenes/C4/Tarea/2.jpg" alt="Gato ciclope">
+                      <img src="../Imagenes/C4/Tarea/2.jpg" alt="Gato ciclope">
                       <p class="tarjeta-texto">Descripción de la tarjeta secundaria</p>
-                      <a class="boton" href="/Clase-dos.html">Ver más</a>
+                      <a class="boton" href="../Clase-dos.html">Ver más</a>
                   </article>
-                  
             </section>
       </section>
 
-      <section>
+      <section id="dimension">
           <h3>Tamaños y unidades</h3>
+
+          <p>Unidades fijas y relativas. La diferencia en una analogía: px es una regla en centímetros, siempre mide lo mismo.
+          % es "la mitad de la mesa": depende de qué tan grande sea la mesa.
+          rem es "una talla estándar que define toda la tienda": si la tienda cambia la talla base, todo cambia con ella.
+          En código, el mismo ejemplo:</p>
+
+            <img src="../Imagenes/Biblioteca/Dimension/Unidades.png" alt="Código CSS y tabla descriptiva de las unidades fijas y relativas">
+
+          <h4>max-width y min-width</h4>
+          <p>Son el límite de crecimiento. El patrón más útil de todo CSS:</p>
+
+            <img src="../Imagenes/Biblioteca/Dimension/Responsive.png" alt="Código CSS (Responsive)">
+
+          <h4>height y object-fit</h4>
+          <p>height fija el alto. Si fijas ancho y alto a una imagen, se deforma.
+          object-fit: cover hace que la imagen rellene la caja recortando lo que sobre, sin deformarla.
+          Así, todas las fotos de tus tarjetas pueden tener el mismo tamaño aunque sus proporciones sean distintas:</p>
+
+            <img src="../Imagenes/Biblioteca/Dimension/Fijacion.png" alt="Código CSS de la fijación de una imagen">
+
+          <section class="clase-seis">
+              <h3>Tamaños y unidades</h3>
+
+              <h4>Píxel (px)</h4>
+              <p>Se establece una medida fija. En el momento en que el contenido supera el ancho, este bajará sin superar el ancho establecido.</p>
+                <div class="caja-px">300px de ancho</div>
+                <div class="caja-px">Aunque sigue teniendo los mismo 300px de ancho, el contenido no supera el ancho establecido.</div>
+
+              <h4>Porcentajes (%)</h4>
+              <p>Relativo al ancho de la caja que lo contiene. El porcentaje establecido puedo fácilmente salirse del marco en el que está contenido.</p>
+              <div class="marco-padre">
+                <div class="hijo-50">50% del padre</div>
+                <div class="hijo-100">100% del padre</div>
+                <div class="hijo-120">120% del padre</div>
+              </div>
+
+              <h4>Medida relativa (rem)</h4>
+              <p>Si no se realiza ningún cambio en la página 1 rem = 16 px.</p>
+              <ol>
+                <li><p class="texto-1rem">Texto de 1rem</p></li>
+                <li><p class="texto-2rem">Texto de 2rem</p></li>
+              </ol>
+
+              <h4>max-width: crecer hasta un límite fijado en CSS</h4>
+              <div class="elastica">Cambia el ancho de la ventana</div>
+
+              <h4>otros</h4>
+              <p>Foto con alto fijo y <code>object-fit: cover</code>:</p>
+              <img class="foto-recortada" src="../Imagenes/C2/Imagen-uno.jpg" alt="Imagen de ejemplo recortada">
+          </section>
+          
+          <section class="tarea-seis">
+              <h3>Tarea 6</h3>
+
+                  <article class="tarjeta">
+                      <h2 class="tarjeta-titulo">Tarjeta Principal</h2>
+                      <img src="../Imagenes/C4/Tarea/1.jpg" alt="Gato atrapado">
+                      <p class="tarjeta-texto">Descripción de la tarjeta principal</p>
+                      <a class="boton" href="../Clase-dos.html">Ver más</a>
+                  </article>
+
+                  <article class="tarjeta secundaria">
+                      <h2 class="tarjeta-titulo">Tarjeta Secundaria</h2>
+                      <img src="../Imagenes/C4/Tarea/2.jpg" alt="Gato ciclope">
+                      <p class="tarjeta-texto">Descripción de la tarjeta secundaria</p>
+                      <a class="boton" href="../Clase-dos.html">Ver más</a>
+                  </article>
+          </section>
+
           <h4>Píxel (px)</h4>
           <h4>Porcentajes (%)</h4>
           <h4>Medida relativa (rem)</h4>
@@ -115,18 +175,18 @@
           <h4>otros</h4>
       </section>
 
-      <section>
+      <section id="flexbox">
           <h3>Flexbox</h3>
             <h4>Alinear</h4>
             <h4>Distribuir</h4>
       </section>
     
-      <section>
+      <section id="grid">
           <h3>Grid</h3>
             <h4>Cuadriculas</h4>
       </section>
 
-      <section>
+      <section id="variados">
           <h3>Variados</h3>
             <h4>Sombras</h4>
             <h4>Bordes redondeados</h4>
@@ -135,17 +195,19 @@
             <h4>otros</h4>
       </section>
 
-      <section>
+      <section id="responsive">
           <h3>Responsive</h3>
       </section>
 
-      <section>
-          <h3>Variables CSS y Organziación del código</h3>
+      <section id="variables">
+          <h3>Variables CSS y Organización del código</h3>
       </section>
     </main>
 
     <footer>
         <p>asdadnadad</p>
     </footer>
+
+    <a href="#" class="boton-flotante">↑</a>
   </body>
 </html>

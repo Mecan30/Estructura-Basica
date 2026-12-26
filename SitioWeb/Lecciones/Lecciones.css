@@ -123,16 +123,12 @@ section .formulario-tres {
 
 /*----- Tarjetas -----*/
 
-div {
-  font-family: Arial, sans-serif;
-  padding-bottom: 10px;
-}
-
 /*----- Tarjeta base -----*/
 
 .tarjeta {
   width: 260px;
   padding: 16px;
+  margin-bottom: 10px;
   border: 1px solid #c9d3de;
   border-radius: 12px;
   background-color: white;
@@ -300,9 +296,9 @@ div {
   text-align: start;
 }
 
-/*----- Modelo De Caja Teoría-----*/
+/*----- Lección 5: Modelo De Caja Teoría-----*/
 
-.Clase-cinco {
+.clase-cinco {
   background-color: #bec3c9;
 }
 
@@ -319,6 +315,7 @@ div {
 
 .caja {
   background-color: lightskyblue;
+  margin-bottom: 10px;
 }
 
 .con-padding {
@@ -336,6 +333,7 @@ div {
 .ancho {
   width: 300px;
   padding: 20px;
+  margin-bottom: 10px;
   border: 5px solid black;
   background-color: lightyellow;
 }
@@ -363,36 +361,123 @@ div {
         Por lo que opté en la adaptación a través de una clase y quedarme con dos tarjetas.
 -----*/
 
-.Tarea-cinco {
+.tarea-cinco {
   background-color: #bec3c9;
 }
 
-.Tarea-cinco .tarjeta {
+.tarea-cinco .tarjeta {
   margin: 10px 0;
 }
 
-.Tarea-cinco * {
+.tarea-cinco * {
   box-sizing: border-box;         /* Ancho total: Antes = 300px y Después = 260px */
 }
 
-.Tarea-cinco img {
+.tarea-cinco img {
   width: 100%;
 }
 
-.Tarea-cinco .boton {
+.tarea-cinco .boton {
   display: inline-block;
 }
 
-.Tarea-cinco .tarjeta {
+.tarea-cinco .tarjeta {
   padding: 5px 10px;
   border-width: 10px;
   border-color: #0a52aa
 }
 
-.Tarea-cinco .secundaria {
+.tarea-cinco .secundaria {
   padding: 2px 4px 8px 16px;
-  margin: 0 auto;
+  margin: 0 auto 10px;
   border-width: 5px;
   border-color: #c41515;
-  /* Quisiera poner un margin-bottom de 10px para separar esta tarjeta de la última parte de la sección, pero lo dejé así por la actividad.*/
+}
+
+/*----- Lección 6: Tamaños y Unidades -----*/
+
+.clase-seis, .tarea-seis {
+  background-color: #bec3c9;
+}
+
+.unidades * {
+  box-sizing: border-box;
+}
+
+.caja-px {
+  width: 300px;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: lightskyblue;
+}
+
+.marco-padre {
+  width: 400px;
+  padding: 10px;
+  background-color: rgb(69, 159, 233);
+}
+
+.hijo-50 {
+  width: 50%;
+  background-color: lightgreen;
+  margin-bottom: 8px;
+}
+
+.hijo-100 {
+  width: 100%;
+  background-color: lightcoral;
+  margin-bottom: 8px;
+}
+
+.hijo-120 {
+  width: 120%;
+  background-color: rgb(78, 80, 199);
+}
+
+.texto-1rem {
+  font-size: 1rem;
+}
+
+.texto-2rem {
+  font-size: 2rem;
+}
+
+.elastica {
+  width: 100%;
+  max-width: 500px;
+  padding: 10px;
+  background-color: gold;
+}
+
+.foto-recortada {
+  width: 100%;
+  max-width: 300px;
+  height: 180px;
+  object-fit: cover;
+}
+
+/*----- Tarea 6: tarjetas flexibles -----*/
+
+.tarea-seis * {
+  box-sizing: border-box;
+}
+
+.tarea-seis .tarjeta {
+  width: 100%;
+  max-width: 260px;
+}
+
+.tarea-seis .tarjeta img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.tarea-seis .tarjeta-titulo {
+  font-size: 1.4rem;
+}
+
+.tarea-seis .tarjeta .boton {
+  display: inline-block;
+  padding: 0.5rem 0.9rem;
 }

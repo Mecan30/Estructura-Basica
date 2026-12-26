@@ -2,6 +2,7 @@
 /*----- Body -----*/
 
 body {
+  font-family: Arial, sans-serif;
   background-color: beige;
 }
 
@@ -17,12 +18,6 @@ header {
 header h2 {
   text-align: center;
   margin-top: 4px;
-}
-
-header ul {
-  list-style: none; /* Quita los puntos, viñetas o guiones */
-  padding: 0;       /* Elimina el espacio vacío de la izquierda donde iban las viñetas */
-  margin: 0;        /* Quita el espacio extra arriba y abajo */
 }
 
 a {
@@ -65,4 +60,29 @@ footer {
 footer h2, footer p {
   margin: 0;
   color: white;
+}
+
+/*----- Botón Flotante -----*/
+
+.boton-flotante {
+  position: fixed;      /* Lo deja pegado a la ventana, no a la página */
+  bottom: 10px;         /* Separación desde el borde inferior */
+  right: 10px;          /* Separación desde el borde derecho */
+  z-index: 1000;        /* Asegura que quede por encima de textos e imágenes */
+}
+
+  /* Estilos visuales básicos */
+.boton-flotante {
+  background-color: #67da91;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 50px;
+  border-style: solid;
+  border-color: black;
+  border-width: 1px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.boton-flotante:hover {
+  background-color: #1ebe5d;
 }
