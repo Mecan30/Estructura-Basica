@@ -300,3 +300,99 @@ div {
   text-align: start;
 }
 
+/*----- Modelo De Caja Teoría-----*/
+
+.Clase-cinco {
+  background-color: #bec3c9;
+}
+
+/*----- Las Cuatro Capas -----*/
+
+.cuadro {
+  padding: 20px;
+  border: 5px solid black;
+  margin: 30px;
+  background-color: rgb(230, 120, 120);
+}
+
+/*----- Padding y Margin -----*/
+
+.caja {
+  background-color: lightskyblue;
+}
+
+.con-padding {
+  padding: 20px;
+}
+
+.con-todo {
+  padding: 20px 40px;
+  border: 3px solid navy;
+  margin: 30px;
+}
+
+/*----- Con y Sin border-box -----*/
+
+.ancho {
+  width: 300px;
+  padding: 20px;
+  border: 5px solid black;
+  background-color: lightyellow;
+}
+
+.medido {
+  box-sizing: border-box;
+}
+
+/*----- Bloque y En Línea -----*/
+
+.enlace {
+  padding: 12px;
+  margin: 20px;
+  background-color: rgb(196, 97, 97);
+}
+
+.enlace-caja {
+  display: inline-block;
+}
+
+/*----- Tarea cinco -----*/
+
+/*-----
+        No hice aplicación de los dos primeros pasos para respetar el avance y mantenerlo igual 
+        Por lo que opté en la adaptación a través de una clase y quedarme con dos tarjetas.
+-----*/
+
+.Tarea-cinco {
+  background-color: #bec3c9;
+}
+
+.Tarea-cinco .tarjeta {
+  margin: 10px 0;
+}
+
+.Tarea-cinco * {
+  box-sizing: border-box;         /* Ancho total: Antes = 300px y Después = 260px */
+}
+
+.Tarea-cinco img {
+  width: 100%;
+}
+
+.Tarea-cinco .boton {
+  display: inline-block;
+}
+
+.Tarea-cinco .tarjeta {
+  padding: 5px 10px;
+  border-width: 10px;
+  border-color: #0a52aa
+}
+
+.Tarea-cinco .secundaria {
+  padding: 2px 4px 8px 16px;
+  margin: 0 auto;
+  border-width: 5px;
+  border-color: #c41515;
+  /* Quisiera poner un margin-bottom de 10px para separar esta tarjeta de la última parte de la sección, pero lo dejé así por la actividad.*/
+}

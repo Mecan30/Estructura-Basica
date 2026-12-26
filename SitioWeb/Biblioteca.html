@@ -13,33 +13,135 @@
   <body>
     <header>
       <h2>Biblioteca</h2>
-      <nav>
-        <a href="">Caja</a>
-        <a href="">Dimensión</a>
-        <a href="">Flexbox</a>
-        <a href="">Grid</a>
-        <a href="">Sombras</a>
-        <a href="">Responsive</a>
-        <a href="">Variables</a>
-        <a href="/SitioWeb/Principal.html">Volver</a>
-      </nav>
+        <nav>
+          <a href="">Caja</a>
+          <a href="">Dimensión</a>
+          <a href="">Flexbox</a>
+          <a href="">Grid</a>
+          <a href="">Sombras</a>
+          <a href="">Responsive</a>
+          <a href="">Variables</a>
+          <a href="/SitioWeb/Principal.html">Volver</a>
+        </nav>
     </header>
 
     <main>
-        <section>
-            <h3>Modelo de caja</h3>
-            <h4>margin</h4>
-            <h4>padding</h4>
-            <h4>border</h4>
-        </section>
+      <section>
+          <h3>Modelo de caja</h3>
 
-        <section>
-            <h3>Tamaños y unidades</h3>
-            <h4>Píxel (px)</h4>
-            <h4>Porcentajes (%)</h4>
-            <h4>Medida relativa (rem)</h4>
-            <p>Si no se realiza ningún cambio en la página 1 rem = 16 px.</p>
-        </section>
+            <p>Todo elemento es una caja con cuatro capas. Imagina un cuadro en una galería.
+            La foto es el contenido, el paspartú blanco que la rodea es el padding,
+            el marco es el borde (border) y el espacio libre en la pared hasta el siguiente cuadro es el margin.
+            Es el mismo ejemplo en código:</p>
+          
+              <img src="/Imagenes/Biblioteca/ModeloCaja/Cuadro.png" alt="Estructura HTML y CSS">
+
+            <h4>Contenido de cada capa</h4>
+              <img src="/Imagenes/Biblioteca/ModeloCaja/Tabla.png" alt="Tabla sobre la ubicación y color de cada capa">
+
+            <h4>Escribir los cuatro lados</h4>
+              <img src="/Imagenes/Biblioteca/ModeloCaja/Margin.png" alt="Código CSS para escribir margin y padding">
+
+            <h4>Elementos de bloque y en línea</h4>
+              <img src="/Imagenes/Biblioteca/ModeloCaja/Bloques-lineas.png" alt="Tabla descriptiva de etiqueatas en bloque y en línea">
+
+            <section class="Clase-cinco">
+              <h3>Lección 5</h3>
+
+                <h4>1. Las cuatro capas</h4>
+                  <div class="cuadro">Foto</div>
+
+                <h4>2. Padding y margin</h4>
+                  
+                  <!--
+                      Aquí hay un padding-bottom aplicado de 10 px ya que lo había aplicado antes para las tarjetas
+                      y no quise hacer las modificaciones en el CSS al crear una clase en el HTML para generar las distinciones.
+                  -->
+                  <div class="caja">Caja A: solo contenido</div>
+
+                  <!-- Apliqué el <br> para generar el salto de línea -->
+                  <br>
+
+                  <div class="caja con-padding">Caja B: con padding</div>
+                  <div class="caja con-todo">Caja C: padding, borde y margin</div>
+
+                <h4>3. Con y sin border-box</h4>
+                  <div class="ancho">Ancho por defecto (content-box)</div>
+                  <br>
+                  <div class="ancho medido">Con border-box</div>
+
+                <h4>4.1 En línea</h4>
+    
+                  <p>Texto de arriba para probar el espacio</p>
+                  <a href="#" class="enlace">Enlace normal (inline)</a>
+                  <p>Texto de abajo para probar el espacio</p>
+
+                <h4>4.2 En bloque</h4>
+
+                  <p>Texto de arriba para probar el espacio</p>
+                  <a href="#" class="enlace enlace-caja">Enlace caja (inline-block)</a>
+                  <p>Texto de abajo para probar el espacio</p>
+
+                <h4>5. Demostración del uso de la herramienta de desarrollo (F12)</h4>
+                  <img src="/Imagenes/Biblioteca/ModeloCaja/Codigo-F12.png" alt="Aplicación de la herramienta de desarrollo">
+            </section>
+
+            <section class="Tarea-cinco">
+              <h3>Tarea 5</h3>
+
+                  <article class="tarjeta">
+                      <h2 class="tarjeta-titulo">Tarjeta Principal</h2>
+                      <img src="/Imagenes/C4/Tarea/1.jpg" alt="Gato atrapado">
+                      <p class="tarjeta-texto">Descripción de la tarjeta principal</p>
+                      <a class="boton" href="/Clase-dos.html">Ver más</a>
+                  </article>
+
+                  <article class="tarjeta secundaria">
+                      <h2 class="tarjeta-titulo">Tarjeta Secundaria</h2>
+                      <img src="/Imagenes/C4/Tarea/2.jpg" alt="Gato ciclope">
+                      <p class="tarjeta-texto">Descripción de la tarjeta secundaria</p>
+                      <a class="boton" href="/Clase-dos.html">Ver más</a>
+                  </article>
+                  
+            </section>
+      </section>
+
+      <section>
+          <h3>Tamaños y unidades</h3>
+          <h4>Píxel (px)</h4>
+          <h4>Porcentajes (%)</h4>
+          <h4>Medida relativa (rem)</h4>
+          <p>Si no se realiza ningún cambio en la página 1 rem = 16 px.</p>
+          <h4>otros</h4>
+      </section>
+
+      <section>
+          <h3>Flexbox</h3>
+            <h4>Alinear</h4>
+            <h4>Distribuir</h4>
+      </section>
+    
+      <section>
+          <h3>Grid</h3>
+            <h4>Cuadriculas</h4>
+      </section>
+
+      <section>
+          <h3>Variados</h3>
+            <h4>Sombras</h4>
+            <h4>Bordes redondeados</h4>
+            <h4>hover</h4>
+            <h4>transiciones</h4>
+            <h4>otros</h4>
+      </section>
+
+      <section>
+          <h3>Responsive</h3>
+      </section>
+
+      <section>
+          <h3>Variables CSS y Organziación del código</h3>
+      </section>
     </main>
 
     <footer>
