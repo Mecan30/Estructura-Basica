@@ -536,7 +536,7 @@ section .formulario-tres {
   flex: 1;
 }
 
-.fila-envuelta .tarjeta {
+.fila-envuelta {
   flex-wrap: wrap;
 }
 
@@ -571,10 +571,239 @@ section .formulario-tres {
 
 .tarjeta-horizontal img {
   width: 200px;
+  height: 160px;
   object-fit: cover;
 }
 
 .tarjeta-cuerpo {
   flex: 1;
+}
+
+/*----- Lección 7 extra: tarjetas fluidas -----*/
+
+.extra-siete {
+  background-color: #bec3c9;
+}
+
+.fluidas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.fluidas .tarjeta {
+  box-sizing: border-box;
+  flex: 1 1 220px;     /* parte de 220px, se estira y se comprime */
+  width: auto;         /* anula el width: 260px fijo de .tarjeta */
+  max-width: 320px;    /* pero nunca más de 320px */
+}
+
+.fluidas .tarjeta img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.una-fila {
+  display: flex;
+  gap: 12px;
+}
+
+.una-fila .tarjeta {
+  box-sizing: border-box;
+  flex: 1;             /* comparten el ancho en partes iguales */
+  min-width: 0;        /* pueden encogerse más que su contenido */
+  width: auto;
+  max-width: 320px;
+}
+
+.una-fila .tarjeta img {
+  width: 100%;
+  height: auto;        /* la imagen se encoge manteniendo sus proporciones */
+}
+
+/*----- Lección 8: Grid -----*/
+
+.clase-ocho, .tarea-ocho {
+  background-color: #bec3c9;
+}
+
+.clase-ocho * {
+  box-sizing: border-box;
+}
+
+.clase-ocho .cuadricula {
+  display: grid;
+  gap: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: white;
+}
+
+.clase-ocho .celda {
+  padding: 16px;
+  background-color: lightgreen;
+  border: 2px solid darkgreen;
+}
+
+.columnas-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.columnas-mixtas {
+  grid-template-columns: 150px 1fr 2fr;
+}
+
+.celda-ancha {
+  grid-column: span 2;
+}
+
+.celda-alta {
+  grid-row: span 2;
+}
+
+.pagina {
+  grid-template-columns: 180px 1fr;
+}
+
+.pagina .cab, .pagina .pie {
+  grid-column: span 2;
+}
+
+.pagina .cab {
+  background-color: lightskyblue;
+}
+
+.pagina .lateral {
+  background-color: gold;
+}
+
+.pagina .pie {
+  background-color: lightcoral;
+}
+
+.autoajuste {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.autoajuste .tarjeta {
+  box-sizing: border-box;
+  width: auto;         /* anula el width: 260px fijo de .tarjeta */
+}
+
+.autoajuste .tarjeta img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/*----- Tarea 8: Grid -----*/
+
+.tarea-ocho {
+  background-color: #bec3c9;
+}
+
+.tarea-ocho * {
+  box-sizing: border-box;
+}
+
+/* 1. Galería */
+.tarea-ocho .galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding: 10px;
+  background-color: white;
+}
+
+.tarea-ocho .galeria img {
+  width: 100%;         /* anula el width: 480px global de img (Estilo-final.css, línea 43) */
+  height: 180px;
+  margin: 0;           /* anula el margin-bottom global de img */
+  object-fit: cover;
+}
+
+.tarea-ocho .galeria .galeria-grande {
+  grid-column: span 2;
+}
+
+/* 2. Los cinco gatos */
+.tarea-ocho .gatos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.tarea-ocho .gatos-grid .tarjeta {
+  width: auto;         /* anula el width: 260px de .tarjeta (línea 128) y de .practica .tarjeta (línea 203) */
+}
+
+.tarea-ocho .gatos-grid .tarjeta img {
+  width: 100%;         /* anula el width: 260px de .tarjeta img (línea 143) */
+}
+
+/* 3. Estructuras de página */
+.tarea-ocho .estructura {
+  display: grid;
+  gap: 10px;
+  padding: 10px;
+  margin-bottom: 16px;
+}
+
+.tarea-ocho .zona {
+  padding: 16px;
+}
+
+/* 3a. Menú a la izquierda */
+.tarea-ocho .estructura-izq {
+  grid-template-columns: 1fr 3fr 1fr;
+  background-color: #fff4d6;
+  border-radius: 16px;
+  border-style: double;
+}
+
+.tarea-ocho .estructura-izq .zona {
+  background-color: #ffd166;
+  border: 2px solid #8a5a00;
+}
+
+.tarea-ocho .estructura-izq .zona-cab,
+.tarea-ocho .estructura-izq .zona-pie {
+  grid-column: span 3;
+}
+
+/* 3b. Menú a la derecha */
+.tarea-ocho .estructura-der {
+  grid-template-columns: 3fr 1fr;
+  background-color: #d6f0ff;
+  border-radius: 16px;
+}
+
+.tarea-ocho .estructura-der .zona {
+  background-color: #7fb2e6;
+  border: 2px dashed navy;
+  border-radius: 12px;
+}
+
+.tarea-ocho .estructura-der .zona-cab,
+.tarea-ocho .estructura-der .zona-pie {
+  grid-column: span 2;
+}
+
+/* 3c. Dos menús laterales */
+.tarea-ocho .estructura-doble {
+  grid-template-columns: 1fr 2fr 1fr;
+  background-color: #1e1e2f;
+}
+
+.tarea-ocho .estructura-doble .zona {
+  background-color: #3a3a5a;
+  border: 2px solid #ffd166;
+  border-radius: 4px;
+  color: white;
+}
+
+.tarea-ocho .estructura-doble .zona-pie {
+  grid-column: span 3;
 }
 
