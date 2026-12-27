@@ -400,7 +400,7 @@ section .formulario-tres {
   background-color: #bec3c9;
 }
 
-.unidades * {
+.clase-seis * {
   box-sizing: border-box;
 }
 
@@ -481,3 +481,100 @@ section .formulario-tres {
   display: inline-block;
   padding: 0.5rem 0.9rem;
 }
+
+
+/*----- Lección 7: Flexbox -----*/
+
+.clase-siete, .tarea-siete {
+  background-color: #bec3c9;
+}
+
+.clase-siete .tarjeta * {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.clase-siete .fila {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: white;
+}
+
+.clase-siete .item {
+  padding: 16px;
+  background-color: lightskyblue;
+  border: 2px solid navy;
+}
+
+.fila-centro {
+  justify-content: center;
+}
+
+.fila-entre {
+  justify-content: space-between;
+}
+
+.fila-final {
+  justify-content: flex-end;
+}
+
+.fila-alta {
+  height: 160px;
+}
+
+.fila-medio {
+  align-items: center;
+}
+
+.fila-columna {
+  flex-direction: column;
+}
+
+.fila-reparto .item {
+  flex: 1;
+}
+
+.fila-envuelta .tarjeta {
+  flex-wrap: wrap;
+}
+
+/*----- Tarea 7: Flexbox -----*/
+
+.tarea-siete div {
+  border-style: solid;
+  padding: 10px;
+  background-color: red;
+  margin-bottom: 5px;
+}
+
+.menu-siete {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+.fila-tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+}
+
+.tarjeta-horizontal {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 600px;
+}
+
+.tarjeta-horizontal img {
+  width: 200px;
+  object-fit: cover;
+}
+
+.tarjeta-cuerpo {
+  flex: 1;
+}
+
