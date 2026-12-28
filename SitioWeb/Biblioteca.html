@@ -595,8 +595,87 @@
       </section>
 
       <section id="variados">
-          <h3>Variados</h3>
+          <h3>Lección 9: sombras, bordes redondeados y hover</h3>
             
+            <p><strong>box-shadow</strong> dibuja una sombra: desplazamiento-x desplazamiento-y desenfoque color.</p>
+              
+              <img src="../Imagenes/Biblioteca/Variados/Variados-RGBA.png" alt="Código CSS rgba">
+
+            <p>rgba(rojo, verde, azul, transparencia) es un color como rgb, con un cuarto valor entre 0 (invisible) y 1 (sólido).
+            Con negro y poca opacidad, la sombra se ve natural. Con desenfoque 0 (por ejemplo 6px 6px 0 navy), sale una sombra dura de estilo retro.</p>
+
+            <p><strong>border-radius</strong> ya lo conoces. Dos casos nuevos: 50% en un cuadrado da un círculo, y 999px en un rectángulo da una pastilla.
+
+            <p><strong>:hover</strong> es una pseudoclase: dice "cuando el mouse está encima". Se escribe pegada al selector: .boton:hover. Cuenta como una clase más a la hora de ganar una pelea de reglas.</p>
+
+            <p><strong>transition</strong> hace que un cambio se deslice en lugar de saltar. Imagina un regulador de luz contra un interruptor. En código, el mismo ejemplo:</p>
+
+              <img src="../Imagenes/Biblioteca/Variados/Variados-transition-hover.png" alt="Código CSS de transition y hover">
+
+            <p><strong>La regla clave:</strong> la transition va en la regla normal, no en :hover. Así anima al entrar y también al salir.</p>
+
+            <p><strong>transform</strong> mueve o cambia un elemento sin alterar la maqueta: translateY(-8px) lo sube 8 px, scale(1.1) lo agranda un 10%.</p>
+
+            <section class="clase-nueve">
+              <h3>Lección 9: sombras, bordes y hover</h3>
+
+              <h4>1. box-shadow</h4>
+              <div class="demo-fila">
+                <div class="caja-sombra sombra-suave">Suave</div>
+                <div class="caja-sombra sombra-fuerte">Fuerte</div>
+                <div class="caja-sombra sombra-color">De color</div>
+              </div>
+
+              <h4>2. border-radius</h4>
+              <div class="demo-fila">
+                <div class="forma redondeada">8px</div>
+                <div class="forma pastilla">pastilla</div>
+                <div class="forma circulo">50%</div>
+              </div>
+
+              <h4>3. hover y transition</h4>
+              <div class="demo-fila">
+                <article class="tarjeta tarjeta-hover">
+                  <h2 class="tarjeta-titulo">Tarjeta con hover</h2>
+                  <img src="../Imagenes/C2/Imagen-uno.jpg" alt="Imagen de ejemplo">
+                  <p class="tarjeta-texto">Pasa el mouse por encima.</p>
+                  <a class="boton" href="Lecciones/Tarjetas.html">Ver más</a>
+                </article>
+                <a class="boton-hover" href="Lecciones/Tarjetas.html">Pasa el mouse</a>
+              </div>
+          </section>
+
+          <section class="tarea-nueve">
+            <div class="parte-uno">
+                <article class="tarjeta">
+                    <h2 class="tarjeta-titulo">Tarjeta Principal</h2>
+                    <img src="../Imagenes/C4/Tarea/1.jpg" alt="Gato atrapado">
+                    <p class="tarjeta-texto">Descripción de la tarjeta principal</p>
+                    <a class="boton" href="../Clase-dos.html">Ver más</a>
+                </article>
+                <a class="b-h" href="#">Tarjeta 1</a>
+            </div>
+
+            <div class="parte-dos">
+                <article class="tarjeta secundaria">
+                    <h2 class="tarjeta-titulo">Tarjeta Secundaria</h2>
+                    <img src="../Imagenes/C4/Tarea/2.jpg" alt="Gato ciclope">
+                    <p class="tarjeta-texto">Descripción de la tarjeta secundaria</p>
+                    <a class="boton" href="../Clase-dos.html">Ver más</a>
+                </article>
+                <a class="b-h" href="#">Tarjeta 2</a>
+            </div>
+
+            <div class="parte-tres">
+                <article class="tarjeta terciaria">
+                    <h2 class="tarjeta-titulo">Tarjeta Terciaria</h2>
+                    <img src="../Imagenes/C4/Tarea/3.jpg" alt="Gato familia">
+                    <p class="tarjeta-texto">Descripción de la tarjeta terciaria</p>
+                    <a class="boton" href="../Clase-dos.html">Ver más</a>
+                </article>
+                <a class="b-h" href="#">Tarjeta 3</a>
+            </div>
+          </section>
       </section>
 
       <section id="responsive">
