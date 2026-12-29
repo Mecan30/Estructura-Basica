@@ -905,6 +905,14 @@ section .formulario-tres {
   background-color: #bec3c9;
 }
 
+
+@media (max-width: 600px) {
+  .tarea-nueve div {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
 .tarea-nueve .tarjeta {
   transform: scale(0.9);
   border-style: solid;
@@ -920,7 +928,7 @@ section .formulario-tres {
 }
 
 .tarea-nueve .tarjeta:hover {
-  transform: translateY(-80px);
+  transform: scale(0.9) translateY(-80px);
   box-shadow: 10px 30px 0 rgba(82, 255, 2, 0.473);
 }
 
@@ -930,7 +938,7 @@ section .formulario-tres {
 }
 
 .tarea-nueve .secundaria:hover {
-  transform: translateX(-80px);
+  transform: scale(0.9) translateX(-80px);
   box-shadow: 10px 30px 0 rgba(230, 255, 2, 0.438);
 }
 
@@ -941,7 +949,7 @@ section .formulario-tres {
 }
 
 .tarea-nueve .terciaria:hover {
-  transform: translateY(80px);
+  transform: scale(0.9) translateY(80px);
   box-shadow: 10px -30px 0 rgba(120, 2, 255, 0.486);
 }
 
@@ -950,8 +958,13 @@ section .formulario-tres {
   transform: scaleY(1.5);
 }
 
+.tarea-nueve {
+  overflow: hidden;   /* Solo estaba probando */
+}
+
 .tarea-nueve div {
   display: flex;
+  flex-wrap: wrap;
   gap: 30px;
 }
 
@@ -963,6 +976,7 @@ section .formulario-tres {
 
 .tarea-nueve .b-h {
   box-shadow: 5px 8px 0 rgba(245, 0, 0, 0.63);
+    transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .tarea-nueve .parte-uno .b-h:hover {
@@ -978,4 +992,98 @@ section .formulario-tres {
 .tarea-nueve .parte-tres .b-h:hover {
   box-shadow: 5px -8px 0 rgba(236, 253, 2, 0.63);
   transform: rotate(45deg);
+}
+
+
+/*----- Lección 10: responsive -----*/
+
+/* Contenedor de la lección | Biblioteca.html, #responsive, .clase-diez */
+.clase-diez {
+  background-color: #bec3c9;
+}
+
+.clase-diez * {
+  box-sizing: border-box;
+}
+
+/* Barra de enlaces: fila en PC, columna en celular | Biblioteca.html, .clase-diez */
+.clase-diez .barra-menu {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  background-color: white;
+}
+
+/* Cuadrícula: 4 columnas en PC, 2 en tableta, 1 en celular | Biblioteca.html, .clase-diez */
+.clase-diez .cuadricula-resp {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  padding: 12px;
+}
+
+.clase-diez .celda-resp {
+  padding: 24px;
+  background-color: lightgreen;
+  border: 2px solid darkgreen;
+}
+
+@media (max-width: 900px) {
+  .clase-diez .cuadricula-resp {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .clase-diez .barra-menu {
+    flex-direction: column;
+  }
+
+  .clase-diez .cuadricula-resp {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*----- Tarea 10: responsive -----*/
+
+/* Contenedor de la tarea | Biblioteca.html, #responsive, .tarea-diez */
+.tarea-diez {
+  background-color: #bec3c9;
+}
+
+.tarea-diez * {
+  box-sizing: border-box;
+}
+
+.tarea-diez .estructura {
+  display: grid;
+  gap: 10px;
+  padding: 10px;
+  margin-bottom: 16px;
+}
+
+.tarea-diez .zona {
+  padding: 16px;
+}
+
+@media (max-width: 600px) {
+.tarea-diez .estructura-resp {
+  grid-template-columns: 1fr;
+}
+}
+
+.tarea-diez .estructura-resp {
+  grid-template-columns: 1fr 3fr 1fr;
+  background-color: #fff4d6;
+  border-radius: 16px;
+}
+
+.tarea-diez .estructura-resp .zona {
+  background-color: #ffd166;
+  border: 2px solid #8a5a00;
+}
+
+.tarea-diez .estructura-resp .zona-cab,
+.tarea-diez .estructura-resp .zona-pie {
+  grid-column: auto;
 }
