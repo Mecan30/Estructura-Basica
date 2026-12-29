@@ -1,0 +1,97 @@
+
+/* Son los estilos genereales de toda la página, como el encabezado, el cuerpo, las particiones del mismo
+el pie de página, y el botón flotante (Aunque esté solo esté aplicado a la biblioteca por ser muy extensa */
+
+/*----- Body -----*/
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: rgb(245, 228, 220);
+}
+
+/*----- Header -----*/
+
+header {
+  background-color: brown;
+  border-style: double;
+  border-width: 6px;
+  padding: 6px;
+}
+
+header h2 {
+  text-align: center;
+  margin-top: 4px;
+}
+
+a {
+  padding: 4px;
+  background-color: aqua;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+header nav {
+  display: flex;
+  gap: 3px;
+  flex-wrap: wrap;
+}
+
+/*----- Main -----*/
+
+section {
+  background-color: rgb(235, 193, 102);
+  border-style: groove;
+  margin-top: 3px;
+}
+
+section h3 {
+  text-align: center;
+  margin-top: 10px;
+}
+
+img {
+  width: 480px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+
+/*----- Footer -----*/
+
+footer {
+  background-color: brown;
+  border-style: double;
+  border-width: 6px;
+  padding: 6px;
+  margin-top: 3px;
+}
+
+footer h2, footer p {
+  margin: 0;
+  color: white;
+}
+
+/*----- Botón Flotante -----*/
+
+.boton-flotante {
+  position: fixed;      /* Lo deja pegado a la ventana, no a la página */
+  bottom: 10px;         /* Separación desde el borde inferior */
+  right: 10px;          /* Separación desde el borde derecho */
+  z-index: 1000;        /* Asegura que quede por encima de textos e imágenes */
+}
+
+  /* Estilos visuales básicos */
+.boton-flotante {
+  background-color: #67da91;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 50px;
+  border-style: solid;
+  border-color: black;
+  border-width: 1px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.boton-flotante:hover {
+  background-color: #1ebe5d;
+}

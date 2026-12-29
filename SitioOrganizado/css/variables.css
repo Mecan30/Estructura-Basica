@@ -1,0 +1,10 @@
+
+/* Paleta y medidas del sitio | se enlaza primero en todos los HTML */
+/* Afecta más que todo a la biblioteca y su secciones internas dentro de otras, tarjetas y cosas así */
+:root {
+  --color-seccion: #bec3c9;
+  --color-primario: #1d4e89;
+  --color-acento: #ffd166;
+  --color-oscuro: #1e1e2f;
+  --sombra-suave: 0 2px 6px rgba(0, 0, 0, 0.2);
+}

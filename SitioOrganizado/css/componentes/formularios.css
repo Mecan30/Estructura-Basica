@@ -1,0 +1,85 @@
+
+/* Definición de los estilos de formularios empleados y todo lo involucrado a ellos en la lección 3.
+Partiendo del general y sus variantes. */
+
+/*----- Formularios -----*/
+
+button {
+  margin-bottom: 10px;
+}
+
+.formularios h4 {
+  margin-bottom: 1px;
+}
+
+/*------ Formulario uno -----*/
+
+section .formulario-uno {
+  background-color: white;
+}
+
+.formulario-uno h1 {
+  color: var(--color-primario);
+}
+
+.formulario-uno strong {
+  color: #333333;
+}
+
+.formulario-uno input {
+  border-radius: 8px;
+}
+
+.formulario-uno button {
+  background-color: seagreen;
+  color: white;
+  border-radius: 8px;
+}
+
+/*------ Formulario dos -----*/
+
+section .formulario-dos {
+  background-color: #8ab18c;
+}
+
+.formulario-dos h1 {
+  color: #0a52aa;
+}
+
+.formulario-dos strong {
+  color: #2a1a4a;
+}
+
+.formulario-dos input {
+  border-radius: 0px;
+}
+
+.formulario-dos button {
+  background-color: rgb(152, 48, 194);
+  color: white;
+  border-radius: 8px;
+}
+
+/*------ Formulario tres -----*/
+
+section .formulario-tres {
+  background-color: #5d84aa;
+}
+
+.formulario-tres h1 {
+  color: #c41515;
+}
+
+.formulario-tres strong {
+  color: white;
+}
+
+.formulario-tres input {
+  border-radius: 20px;
+}
+
+.formulario-tres button {
+  background-color: rgb(139, 72, 46);
+  color: white;
+  border-radius: 8px;
+}

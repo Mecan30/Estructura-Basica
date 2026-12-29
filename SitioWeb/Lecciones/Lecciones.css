@@ -807,6 +807,20 @@ section .formulario-tres {
   grid-column: span 3;
 }
 
+/* No veo ningún cambio.
+Estructuras de la Tarea 8 en una columna en celular | Biblioteca.html, #grid, .tarea-ocho 
+@media (max-width: 600px) {
+  .tarea-ocho .estructura-izq,
+  .tarea-ocho .estructura-der,
+  .tarea-ocho .estructura-doble {
+    grid-template-columns: 1fr;
+  }
+
+  .tarea-ocho .estructura .zona {
+    grid-column: auto;
+  }
+}
+*/
 
 /*----- Lección 9: sombras, bordes y hover -----*/
 
@@ -1066,12 +1080,6 @@ section .formulario-tres {
   padding: 16px;
 }
 
-@media (max-width: 600px) {
-.tarea-diez .estructura-resp {
-  grid-template-columns: 1fr;
-}
-}
-
 .tarea-diez .estructura-resp {
   grid-template-columns: 1fr 3fr 1fr;
   background-color: #fff4d6;
@@ -1083,7 +1091,20 @@ section .formulario-tres {
   border: 2px solid #8a5a00;
 }
 
+/* No veo ningún cambio.
+.tarea-diez .estructura-resp .zona-cab,
+.tarea-diez .estructura-resp .zona-pie {
+  grid-column: span 3;
+*/
+
+@media (max-width: 600px) {
+.tarea-diez .estructura-resp {
+  grid-template-columns: 1fr;
+}
+
 .tarea-diez .estructura-resp .zona-cab,
 .tarea-diez .estructura-resp .zona-pie {
   grid-column: auto;
 }
+}
+

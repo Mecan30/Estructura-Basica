@@ -1,0 +1,288 @@
+
+/* Aplicación de estilos visuales y transcciones al momento de interactuar con el mause. */
+
+/*----- Lección 9: sombras, bordes y hover -----*/
+
+/* Contenedor de la lección | Biblioteca.html, #variados, .clase-nueve */
+.clase-nueve {
+  background-color: var(--color-seccion);
+}
+
+.clase-nueve * {
+  box-sizing: border-box;
+}
+
+/* Fila flexible para ordenar las demos | Biblioteca.html, .clase-nueve */
+.clase-nueve .demo-fila {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  padding: 16px;
+}
+
+/* Cajas de ejemplo para sombras y formas | Biblioteca.html, .clase-nueve */
+.clase-nueve .caja-sombra,
+.clase-nueve .forma {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 140px;
+  height: 140px;
+  background-color: white;
+}
+
+.clase-nueve .sombra-suave {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.clase-nueve .sombra-fuerte {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.clase-nueve .sombra-color {
+  box-shadow: 6px 6px 0 navy;
+}
+
+.clase-nueve .redondeada {
+  border-radius: 8px;
+  background-color: lightskyblue;
+}
+
+.clase-nueve .pastilla {
+  width: 200px;
+  height: 70px;
+  border-radius: 999px;
+  background-color: gold;
+}
+
+.clase-nueve .circulo {
+  border-radius: 50%;
+  background-color: lightcoral;
+}
+
+/* Tarjeta que se eleva al pasar el mouse | Biblioteca.html, .clase-nueve */
+.clase-nueve .tarjeta-hover {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.clase-nueve .tarjeta-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.35);
+}
+
+.demo-fila img {
+  width: 100%;
+}
+
+/* Botón que cambia de color y crece | Biblioteca.html, .clase-nueve */
+.clase-nueve .boton-hover {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  background-color: var(--color-primario);
+  color: white;
+  border-radius: 8px;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.clase-nueve .boton-hover:hover {
+  background-color: var(--color-acento);
+  color: var(--color-oscuro);
+  transform: scale(1.1);
+}
+
+/*----- Tarea 9 -----*/
+
+.tarea-nueve {
+  background-color: var(--color-seccion);
+}
+
+
+@media (max-width: 600px) {
+  .tarea-nueve div {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+.tarea-nueve .tarjeta {
+  transform: scale(0.9);
+  border-style: solid;
+  border-color: black;
+  box-shadow: 5px 8px 0 rgba(245, 0, 0, 0.63);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.tarea-nueve img {
+  height: 260px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.tarea-nueve .tarjeta:hover {
+  transform: scale(0.9) translateY(-80px);
+  box-shadow: 10px 30px 0 rgba(82, 255, 2, 0.473);
+}
+
+.tarea-nueve .secundaria {
+  border-color: red;
+  background-color: rgb(145, 255, 0);
+}
+
+.tarea-nueve .secundaria:hover {
+  transform: scale(0.9) translateX(-80px);
+  box-shadow: 10px 30px 0 rgba(230, 255, 2, 0.438);
+}
+
+.tarea-nueve .terciaria {
+  border-color: blue;
+  background-color: rgb(177, 70, 70);
+  text-transform: capitalize;
+}
+
+.tarea-nueve .terciaria:hover {
+  transform: scale(0.9) translateY(80px);
+  box-shadow: 10px -30px 0 rgba(120, 2, 255, 0.486);
+}
+
+.tarea-nueve .terciaria p {
+  color: white;
+  transform: scaleY(1.5);
+}
+
+.tarea-nueve {
+  overflow: hidden;   /* Solo estaba probando */
+}
+
+.tarea-nueve div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.tarea-nueve div a {
+  width: 120px;
+  height: 40px;
+  align-self: center;
+}
+
+.tarea-nueve .b-h {
+  box-shadow: 5px 8px 0 rgba(245, 0, 0, 0.63);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarea-nueve .parte-uno .b-h:hover {
+  box-shadow: 5px 8px 0 rgba(253, 2, 232, 0.63);
+  transform: rotate(-45deg);
+}
+
+.tarea-nueve .parte-dos .b-h:hover {
+  box-shadow: -5px -8px 0 rgba(2, 27, 253, 0.63);
+  transform: rotate(180deg);
+}
+
+.tarea-nueve .parte-tres .b-h:hover {
+  box-shadow: 5px -8px 0 rgba(236, 253, 2, 0.63);
+  transform: rotate(45deg);
+}
+
+
+/*----- Lección 10: responsive -----*/
+
+/* Contenedor de la lección | Biblioteca.html, #responsive, .clase-diez */
+.clase-diez {
+  background-color: var(--color-seccion);
+}
+
+.clase-diez * {
+  box-sizing: border-box;
+}
+
+/* Barra de enlaces: fila en PC, columna en celular | Biblioteca.html, .clase-diez */
+.clase-diez .barra-menu {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  background-color: white;
+}
+
+/* Cuadrícula: 4 columnas en PC, 2 en tableta, 1 en celular | Biblioteca.html, .clase-diez */
+.clase-diez .cuadricula-resp {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  padding: 12px;
+}
+
+.clase-diez .celda-resp {
+  padding: 24px;
+  background-color: lightgreen;
+  border: 2px solid darkgreen;
+}
+
+@media (max-width: 900px) {
+  .clase-diez .cuadricula-resp {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .clase-diez .barra-menu {
+    flex-direction: column;
+  }
+
+  .clase-diez .cuadricula-resp {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*----- Tarea 10: responsive -----*/
+
+/* Contenedor de la tarea | Biblioteca.html, #responsive, .tarea-diez */
+.tarea-diez {
+  background-color: var(--color-seccion);
+}
+
+.tarea-diez * {
+  box-sizing: border-box;
+}
+
+.tarea-diez .estructura {
+  display: grid;
+  gap: 10px;
+  padding: 10px;
+  margin-bottom: 16px;
+}
+
+.tarea-diez .zona {
+  padding: 16px;
+}
+
+.tarea-diez .estructura-resp {
+  grid-template-columns: 1fr 3fr 1fr;
+  background-color: #fff4d6;
+  border-radius: 16px;
+}
+
+.tarea-diez .estructura-resp .zona {
+  background-color: var(--color-acento);
+  border: 2px solid #8a5a00;
+}
+
+/* No veo ningún cambio.
+.tarea-diez .estructura-resp .zona-cab,
+.tarea-diez .estructura-resp .zona-pie {
+  grid-column: span 3;
+*/
+
+@media (max-width: 600px) {
+.tarea-diez .estructura-resp {
+  grid-template-columns: 1fr;
+}
+
+.tarea-diez .estructura-resp .zona-cab,
+.tarea-diez .estructura-resp .zona-pie {
+  grid-column: auto;
+}
+}

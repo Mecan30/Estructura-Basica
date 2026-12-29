@@ -1,0 +1,746 @@
+
+<!doctype html>
+
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Biblioteca</title>
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/componentes/tarjeta.css">
+    <link rel="stylesheet" href="css/componentes/formulario.css">
+    <link rel="stylesheet" href="css/componentes/etiquetas.css">
+    <link rel="stylesheet" href="css/lecciones/leccion-05-06.css">
+    <link rel="stylesheet" href="css/lecciones/leccion-07-08.css">
+    <link rel="stylesheet" href="css/lecciones/leccion-09-10.css">
+  </head>
+
+  <body>
+    <header>
+      <h2>Biblioteca</h2>
+        <nav>
+          <a href="#modelo-caja">Caja</a>
+          <a href="#dimension">Dimensión</a>
+          <a href="#flexbox">Flexbox</a>
+          <a href="#grid">Grid</a>
+          <a href="#variados">Variados</a>
+          <a href="#responsive">Responsive</a>
+          <a href="#variables">Variables</a>
+          <a href="Principal.html">Volver</a>
+        </nav>
+    </header>
+
+    <main>
+
+      <!-- Apartado de Modelo De Caja -->
+
+      <section id="modelo-caja">
+          <h3>Modelo de caja</h3>
+
+            <p>Todo elemento es una caja con cuatro capas. Imagina un cuadro en una galería.
+            La foto es el contenido, el paspartú blanco que la rodea es el padding,
+            el marco es el borde (border) y el espacio libre en la pared hasta el siguiente cuadro es el margin.
+            Es el mismo ejemplo en código:</p>
+          
+              <img src="../Imagenes/Biblioteca/ModeloCaja/Cuadro.png" alt="Estructura HTML y CSS">
+
+            <h4>Contenido de cada capa</h4>
+              <img src="../Imagenes/Biblioteca/ModeloCaja/Tabla.png" alt="Tabla sobre la ubicación y color de cada capa">
+
+            <h4>Escribir los cuatro lados</h4>
+              <img src="../Imagenes/Biblioteca/ModeloCaja/Margin.png" alt="Código CSS para escribir margin y padding">
+
+            <h4>Elementos de bloque y en línea</h4>
+              <img src="../Imagenes/Biblioteca/ModeloCaja/Bloques-lineas.png" alt="Tabla descriptiva de etiquetas en bloque y en línea">
+
+            <!-- Ejemplo De La Lección 5 -->
+
+            <section class="clase-cinco">
+              <h3>Lección 5</h3>
+
+                <h4>1. Las cuatro capas</h4>
+                  <div class="cuadro">Foto</div>
+
+                <h4>2. Padding y margin</h4>
+                  
+                  <div class="caja">Caja A: solo contenido</div>
+
+                  <div class="caja con-padding">Caja B: con padding</div>
+                  <div class="caja con-todo">Caja C: padding, borde y margin</div>
+
+                <h4>3. Con y sin border-box</h4>
+                  <div class="ancho">Ancho por defecto (content-box)</div>
+                  <div class="ancho medido">Con border-box</div>
+
+                <h4>4.1 En línea</h4>
+    
+                  <p>Texto de arriba para probar el espacio</p>
+                  <a href="#" class="enlace">Enlace normal (inline)</a>
+                  <p>Texto de abajo para probar el espacio</p>
+
+                <h4>4.2 En bloque</h4>
+
+                  <p>Texto de arriba para probar el espacio</p>
+                  <a href="#" class="enlace enlace-caja">Enlace caja (inline-block)</a>
+                  <p>Texto de abajo para probar el espacio</p>
+
+                <h4>5. Demostración del uso de la herramienta de desarrollo (F12)</h4>
+                  <img src="../Imagenes/Biblioteca/ModeloCaja/Codigo-F12.png" alt="Aplicación de la herramienta de desarrollo">
+            </section>
+
+            <!-- Tarea A Realizar La Lección 5 -->
+
+            <section class="tarea-cinco">
+              <h3>Tarea 5</h3>
+
+                  <article class="tarjeta">
+                      <h2 class="tarjeta-titulo">Tarjeta Principal</h2>
+                      <img src="../Imagenes/C4/Tarea/1.jpg" alt="Gato atrapado">
+                      <p class="tarjeta-texto">Descripción de la tarjeta principal</p>
+                      <a class="boton" href="../Clase-dos.html">Ver más</a>
+                  </article>
+
+                  <article class="tarjeta secundaria">
+                      <h2 class="tarjeta-titulo">Tarjeta Secundaria</h2>
+                      <img src="../Imagenes/C4/Tarea/2.jpg" alt="Gato ciclope">
+                      <p class="tarjeta-texto">Descripción de la tarjeta secundaria</p>
+                      <a class="boton" href="../Clase-dos.html">Ver más</a>
+                  </article>
+            </section>
+      </section>
+
+
+      <!-- Apartado De Tamaños y Unidades -->
+
+      <section id="dimension">
+          <h3>Tamaños y unidades</h3>
+
+          <p>Unidades fijas y relativas. La diferencia en una analogía: px es una regla en centímetros, siempre mide lo mismo.
+          % es "la mitad de la mesa": depende de qué tan grande sea la mesa.
+          rem es "una talla estándar que define toda la tienda": si la tienda cambia la talla base, todo cambia con ella.
+          En código, el mismo ejemplo:</p>
+
+            <img src="../Imagenes/Biblioteca/Dimension/Unidades.png" alt="Código CSS y tabla descriptiva de las unidades fijas y relativas">
+
+          <h4>max-width y min-width</h4>
+          <p>Son el límite de crecimiento. El patrón más útil de todo CSS:</p>
+
+            <img src="../Imagenes/Biblioteca/Dimension/Responsive.png" alt="Código CSS (Responsive)">
+
+          <h4>height y object-fit</h4>
+          <p><strong>height</strong> fija el alto. Si fijas ancho y alto a una imagen, se deforma.
+          object-fit: cover hace que la imagen rellene la caja recortando lo que sobre, sin deformarla.
+          Así, todas las fotos de tus tarjetas pueden tener el mismo tamaño aunque sus proporciones sean distintas:</p>
+
+            <img src="../Imagenes/Biblioteca/Dimension/Fijacion.png" alt="Código CSS de la fijación de una imagen">
+
+          <!-- Ejemplo De La Lección 6 -->
+
+          <section class="clase-seis">
+              <h3>Lección 6</h3>
+
+              <h4>Píxel (px)</h4>
+              <p>Se establece una medida fija. En el momento en que el contenido supera el ancho, este bajará sin superar el ancho establecido.</p>
+                <div class="caja-px">300px de ancho</div>
+                <div class="caja-px">Aunque sigue teniendo la misma medida de 300px de ancho, el contenido no supera el ancho establecido.</div>
+
+              <h4>Porcentajes (%)</h4>
+              <p>Relativo al ancho de la caja que lo contiene. El porcentaje establecido puede fácilmente salirse del marco en el que está contenido.</p>
+              <div class="marco-padre">
+                <div class="hijo-50">50% del padre</div>
+                <div class="hijo-100">100% del padre</div>
+                <div class="hijo-120">120% del padre</div>
+              </div>
+
+              <h4>Medida relativa (rem)</h4>
+              <p>Si no se realiza ningún cambio en la página 1 rem = 16 px.</p>
+              <ol>
+                <li><p class="texto-1rem">Texto de 1rem</p></li>
+                <li><p class="texto-2rem">Texto de 2rem</p></li>
+              </ol>
+
+              <h4>max-width: crecer hasta un límite fijado en CSS</h4>
+              <div class="elastica">Cambia el ancho de la ventana</div>
+
+              <h4>otros</h4>
+              <p>Foto con alto fijo y <code>object-fit: cover</code>:</p>
+              <img class="foto-recortada" src="../Imagenes/C2/Imagen-uno.jpg" alt="Imagen de ejemplo recortada">
+          </section>
+
+          <!-- Tarea A Realizar La Lección 6 -->
+          
+          <section class="tarea-seis practica">
+              <h3>Tarea 6</h3>
+
+                  <article class="tarjeta">
+                      <h2 class="tarjeta-titulo">Tarjeta Principal</h2>
+                      <img src="../Imagenes/C4/Tarea/1.jpg" alt="Gato atrapado">
+                      <p class="tarjeta-texto">Descripción de la tarjeta principal</p>
+                      <a class="boton" href="../Clase-dos.html">Ver más</a>
+                  </article>
+
+                  <article class="tarjeta secundaria">
+                      <h2 class="tarjeta-titulo">Tarjeta Secundaria</h2>
+                      <img src="../Imagenes/C4/Tarea/2.jpg" alt="Gato ciclope">
+                      <p class="tarjeta-texto">Descripción de la tarjeta secundaria</p>
+                      <a class="boton" href="../Clase-dos.html">Ver más</a>
+                  </article>
+          </section>
+      </section>
+
+
+      <!-- Apartado De flexbox -->
+
+      <section id="flexbox">
+          <h3>Flexbox</h3>
+            
+            <p>Los elementos de bloque (div, article, p) se apilan uno debajo del otro. Para ponerlos en fila usas Flexbox.
+            Le pones <strong>display: flex</strong> al contenedor (el padre) y sus hijos directos se acomodan en fila.</p>
+
+            <p>Una analogía: un estante de librería. El estante (padre) decide cómo se acomodan los libros; los libros (hijos) no hacen nada.
+            En código, el mismo ejemplo:</p>
+
+              <img src="../Imagenes/Biblioteca/Flexbox/Flexbox-Analogia.png" alt="Comportamiento de flexbox usando la analogía de un librero">
+
+            <h4>Dos ejes</h4>
+
+            <p>Flexbox tiene un eje principal (por defecto, horizontal) y un eje cruzado (el perpendicular).</p>
+
+              <img src="../Imagenes/Biblioteca/Flexbox/Flexbox-Ejes.png" alt="Tabla descriptiva de los ejes de flexbox">
+
+            <h4>Hijos</h4>
+
+              <p>flex: 1. Significa "reparte el espacio sobrante en partes iguales entre todos los hijos que lo tengan".
+              Con tres hijos con flex: 1, cada uno ocupa un tercio.</p>
+
+            <h4>Centrar algo perfectamente</h4>
+
+              <img src="../Imagenes/Biblioteca/Flexbox/Flexbox-Centrar.png" alt="Código CSS para centrar un contenido">
+
+          <!-- Ejemplo De La Lección 7 -->
+          
+          <section class="clase-siete">
+              <h3>Lección 7: Flexbox</h3>
+
+                <h4>1. display: flex</h4>
+                  <div class="fila">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                    <div class="item">4</div>
+                  </div>
+
+                <h4>2. justify-content</h4>
+                  <p>center</p>
+                  <div class="fila fila-centro">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                  </div>
+              
+                  <p>space-between</p>
+                  <div class="fila fila-entre">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                  </div>
+              
+                  <p>flex-end</p>
+                  <div class="fila fila-final">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                  </div>
+
+                <h4>3. align-items y centrado perfecto</h4>
+              
+                  <div class="fila fila-alta fila-medio">
+                    <div class="item">Centrado en vertical</div>
+                    <div class="item">align-items: center</div>
+                  </div>
+              
+                  <div class="fila fila-alta fila-centro fila-medio">
+                    <div class="item">Centrado en todo</div>
+                  </div>
+
+                <h4>4. flex-direction: column</h4>
+                  <div class="fila fila-columna">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                  </div>
+
+                <h4>5. flex: 1</h4>
+                  <div class="fila fila-reparto">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                  </div>
+
+                <h4>6. flex-wrap y tarjetas en fila</h4>
+                  <div class="fila fila-envuelta">
+                    <article class="tarjeta">
+                      <h2 class="tarjeta-titulo">Tarjeta clásica</h2>
+                      <img src="../Imagenes/C2/Imagen-uno.jpg" alt="Imagen de ejemplo">
+                      <p class="tarjeta-texto">Ahora las tarjetas van en fila.</p>
+                      <a class="boton" href="Lecciones/Tarjetas.html">Ver más</a>
+                    </article>
+
+                    <article class="tarjeta destacada">
+                      <h2 class="tarjeta-titulo">Tarjeta destacada</h2>
+                      <img src="../Imagenes/C2/Imagen-dos.jpg" alt="Imagen de ejemplo">
+                      <p class="tarjeta-texto">Si no caben, pasan a la siguiente línea.</p>
+                      <a class="boton" href="Lecciones/Tarjetas.html">Ver más</a>
+                    </article>
+
+                    <article class="tarjeta oscura">
+                      <h2 class="tarjeta-titulo">Tarjeta oscura</h2>
+                      <img src="../Imagenes/C2/Imagen-tres.jpg" alt="Imagen de ejemplo">
+                      <p class="tarjeta-texto">Gracias a flex-wrap y gap.</p>
+                      <a class="boton" href="Lecciones/Tarjetas.html">Ver más</a>
+                    </article>
+                  </div>
+          </section>
+
+              
+          <!-- Tarea A Realizar La Lección 7 -->
+
+          <section class="tarea-siete">
+            
+            <!-- No llevan a ningún lado, hace scroll al inicio -->
+              <h3>Tarea 7</h3>
+            <div>
+              <nav class="menu-siete">
+                <a href="#">Enlace #1</a>
+                <a href="#">Enlace #2</a>
+                <a href="#">Enlace #3</a>
+                <a href="#">Enlace #4</a>
+                <a href="#">Enlace #5</a>
+              </nav>
+            </div>
+            
+            <div class="fila-tarjetas practica">
+              <article class="tarjeta">
+                  <h2 class="tarjeta-titulo">Tarjeta Principal</h2>
+                  <img src="../Imagenes/C4/Tarea/1.jpg" alt="Gato atrapado">
+                  <p class="tarjeta-texto">Descripción de la tarjeta principal</p>
+                  <a class="boton" href="../Clase-dos.html">Ver más</a>
+              </article>
+
+              <article class="tarjeta secundaria">
+                  <h2 class="tarjeta-titulo">Tarjeta Secundaria</h2>
+                  <img src="../Imagenes/C4/Tarea/2.jpg" alt="Gato ciclope">
+                  <p class="tarjeta-texto">Descripción de la tarjeta secundaria</p>
+                  <a class="boton" href="../Clase-dos.html">Ver más</a>
+              </article>
+
+              <article class="tarjeta terciaria">
+                  <h2 class="tarjeta-titulo">Tarjeta Terciaria</h2>
+                  <img src="../Imagenes/C4/Tarea/3.jpg" alt="Gato familia">
+                  <p class="tarjeta-texto">Descripción de la tarjeta terciaria</p>
+                  <a class="boton" href="../Clase-dos.html">Ver más</a>
+              </article>
+
+              <article class="tarjeta cuaternaria">
+                  <h2 class="tarjeta-titulo">Tarjeta Cuaternaria</h2>
+                  <img src="../Imagenes/C4/Tarea/4.jpg" alt="gato Kamehameha">
+                  <p class="tarjeta-texto">Descripción de la tarjeta cuaternaria</p>
+                  <a class="boton" href="../Clase-dos.html">Ver más</a>
+              </article>
+            
+              <article class="tarjeta quinaria">
+                  <h2 class="tarjeta-titulo">Tarjeta Quinaria</h2>
+                  <img src="../Imagenes/C4/Tarea/5.jpg" alt="Gato velón">
+                  <p class="tarjeta-texto">Descripción de la tarjeta quinaria</p>
+                  <a class="boton" href="../Clase-dos.html">Ver más</a>
+              </article>
+            </div>
+
+              <article class="tarjeta-horizontal">
+                  <img src="../Imagenes/C4/Tarea/4.jpg" alt="gato Kamehameha">
+                    <div class="tarjeta-cuerpo">
+                      <h2 class="tarjeta-titulo">Tarjeta Cuaternaria</h2>
+                      <p class="tarjeta-texto">Descripción de la tarjeta cuaternaria</p>
+                      <a class="boton" href="../Clase-dos.html">Ver más</a>
+                    </div>
+              </article>
+          </section>
+
+          <section class="extra-siete">
+              <h3>Lección 7 extra: tarjetas fluidas</h3>
+
+              <h4>flex: 1 1 220px con flex-wrap</h4>
+              <div class="fluidas">
+                <article class="tarjeta">
+                  <h2 class="tarjeta-titulo">Tarjeta clásica</h2>
+                  <img src="../Imagenes/C2/Imagen-uno.jpg" alt="Imagen de ejemplo">
+                  <p class="tarjeta-texto">Crece, se encoge y salta de línea.</p>
+                  <a class="boton" href="Lecciones/Tarjetas.html">Ver más</a>
+                </article>
+
+                <article class="tarjeta destacada">
+                  <h2 class="tarjeta-titulo">Tarjeta destacada</h2>
+                  <img src="../Imagenes/C2/Imagen-dos.jpg" alt="Imagen de ejemplo">
+                  <p class="tarjeta-texto">Misma estructura, otra clase.</p>
+                  <a class="boton" href="Lecciones/Tarjetas.html">Ver más</a>
+                </article>
+
+                <article class="tarjeta oscura">
+                  <h2 class="tarjeta-titulo">Tarjeta oscura</h2>
+                  <img src="../Imagenes/C2/Imagen-tres.jpg" alt="Imagen de ejemplo">
+                  <p class="tarjeta-texto">Las clases se combinan.</p>
+                  <a class="boton" href="Lecciones/Tarjetas.html">Ver más</a>
+                </article>
+              </div>
+
+              <h4>flex: 1 sin wrap (una sola fila)</h4>
+              <div class="una-fila">
+                <article class="tarjeta">
+                  <h2 class="tarjeta-titulo">Tarjeta clásica</h2>
+                  <img src="../Imagenes/C2/Imagen-uno.jpg" alt="Imagen de ejemplo">
+                  <p class="tarjeta-texto">Crece, se encoge y salta de línea.</p>
+                  <a class="boton" href="Lecciones/Tarjetas.html">Ver más</a>
+                </article>
+
+                <article class="tarjeta destacada">
+                  <h2 class="tarjeta-titulo">Tarjeta destacada</h2>
+                  <img src="../Imagenes/C2/Imagen-dos.jpg" alt="Imagen de ejemplo">
+                  <p class="tarjeta-texto">Misma estructura, otra clase.</p>
+                  <a class="boton" href="Lecciones/Tarjetas.html">Ver más</a>
+                </article>
+
+                <article class="tarjeta oscura">
+                  <h2 class="tarjeta-titulo">Tarjeta oscura</h2>
+                  <img src="../Imagenes/C2/Imagen-tres.jpg" alt="Imagen de ejemplo">
+                  <p class="tarjeta-texto">Las clases se combinan.</p>
+                  <a class="boton" href="Lecciones/Tarjetas.html">Ver más</a>
+                </article>
+              </div>
+          </section>
+      </section>
+    
+
+      <!-- Lección 8: Apartado De grid -->
+
+      <section id="grid">
+          <h3>Grid</h3>
+            
+            <p>Flexbox contra Grid. Flexbox ordena en una dimensión (una fila o una columna). Grid ordena en dos a la vez: filas y columnas.
+            Una analogía: un cartón de huevos, con celdas fijas en filas y columnas. En código, el mismo ejemplo:</p>
+
+              <img src="../Imagenes/Biblioteca/Grid/Grid-Orden.png" alt="Estructura HTML y CSS de grip">
+
+            <h4>Piezas</h4>
+
+            <p>fr significa "fracción del espacio disponible". Con 1fr 2fr, la segunda columna es el doble de ancha que la primera.
+            Se puede mezclar con medidas fijas: 150px 1fr 2fr deja 150 px a la primera y reparte el resto en tercios (uno y dos).
+            repeat(3, 1fr) es lo mismo que escribir 1fr 1fr 1fr.</p>
+
+              <img src="../Imagenes/Biblioteca/Grid/Grid-Propiedades.png" alt="Propiedades">
+
+            <h4>La estrella para tus tarjetas</h4>
+
+              <img src="../Imagenes/Biblioteca/Grid/Grid-Auto.png" alt="Código CSS para repartir automaticamente el espacio disponible en columnas">
+
+            <p>Se lee así: "haz tantas columnas como quepan, cada una de mínimo 220 px y máximo una parte igual del espacio (minmax(mínimo, máximo))".
+            Es el comportamiento que querías: las tarjetas se encogen, saltan de fila solas, y todas miden lo mismo, también las de la última fila.</p>
+
+            <h4>¿Cuál conviene usar?</h4>
+
+            <p><strong>Flexbox</strong> para un componente (un menú, los elementos dentro de una tarjeta, una fila de botones).
+            <strong>Grid</strong> para repartir una zona en filas y columnas (una galería, tarjetas, la estructura de una página).</p>
+
+            <section class="clase-ocho">
+              <h3>Lección 8: Grid</h3>
+
+              <h4>1. repeat(3, 1fr)</h4>
+              <div class="cuadricula columnas-3">
+                <div class="celda">1</div>
+                <div class="celda">2</div>
+                <div class="celda">3</div>
+                <div class="celda">4</div>
+                <div class="celda">5</div>
+                <div class="celda">6</div>
+              </div>
+
+              <h4>2. Columnas mixtas: 150px 1fr 2fr</h4>
+              <div class="cuadricula columnas-mixtas">
+                <div class="celda">150px</div>
+                <div class="celda">1fr</div>
+                <div class="celda">2fr</div>
+              </div>
+
+              <h4>3. span: celdas que ocupan varias columnas o filas</h4>
+              <div class="cuadricula columnas-3">
+                <div class="celda celda-ancha">1 (ocupa 2 columnas)</div>
+                <div class="celda">2</div>
+                <div class="celda celda-alta">3 (ocupa 2 filas)</div>
+                <div class="celda">4</div>
+                <div class="celda">5</div>
+                <div class="celda">6</div>
+              </div>
+
+              <h4>4. Estructura de página</h4>
+              <div class="cuadricula pagina">
+                <div class="celda cab">Cabecera (2 columnas)</div>
+                <div class="celda lateral">Menú lateral</div>
+                <div class="celda principal">Contenido principal</div>
+                <div class="celda pie">Pie (2 columnas)</div>
+              </div>
+
+              <h4>5. auto-fit y minmax: tarjetas que se acomodan solas</h4>
+              <div class="cuadricula autoajuste">
+                <article class="tarjeta">
+                  <h2 class="tarjeta-titulo">Tarjeta clásica</h2>
+                  <img src="../Imagenes/C2/Imagen-uno.jpg" alt="Imagen de ejemplo">
+                  <p class="tarjeta-texto">Crece, se encoge y salta de línea.</p>
+                  <a class="boton" href="Lecciones/Tarjetas.html">Ver más</a>
+                </article>
+
+                <article class="tarjeta destacada">
+                  <h2 class="tarjeta-titulo">Tarjeta destacada</h2>
+                  <img src="../Imagenes/C2/Imagen-dos.jpg" alt="Imagen de ejemplo">
+                  <p class="tarjeta-texto">Misma estructura, otra clase.</p>
+                  <a class="boton" href="Lecciones/Tarjetas.html">Ver más</a>
+                </article>
+
+                <article class="tarjeta oscura">
+                  <h2 class="tarjeta-titulo">Tarjeta oscura</h2>
+                  <img src="../Imagenes/C2/Imagen-tres.jpg" alt="Imagen de ejemplo">
+                  <p class="tarjeta-texto">Las clases se combinan.</p>
+                  <a class="boton" href="Lecciones/Tarjetas.html">Ver más</a>
+                </article>
+
+                <article class="tarjeta quinaria">
+                  <h2 class="tarjeta-titulo">Tarjeta Quinaria</h2>
+                  <img src="../Imagenes/C4/Tarea/5.jpg" alt="Gato velón">
+                  <p class="tarjeta-texto">Descripción de la tarjeta quinaria</p>
+                  <a class="boton" href="../Clase-dos.html">Ver más</a>
+                </article>
+              </div>
+            </section>
+
+            <section class="tarea-ocho">
+              <h3>Tarea 8</h3>
+
+              <h4>1. Galería de fotos</h4>
+              <div class="galeria">
+                <img class="galeria-grande" src="../Imagenes/C2/Imagen-uno.jpg" alt="Imagen uno">
+                <img src="../Imagenes/C2/Imagen-dos.jpg" alt="Imagen dos">
+                <img src="../Imagenes/C2/Imagen-tres.jpg" alt="Imagen tres">
+                <img src="../Imagenes/C2/Imagen-cuatro.jpg" alt="Imagen cuatro">
+                <img src="../Imagenes/C4/Tarea/1.jpg" alt="Gato atrapado">
+              </div>
+
+              <h4>2. Los cinco gatos en Grid</h4>
+              <div class="gatos-grid practica">
+                <article class="tarjeta">
+                    <h2 class="tarjeta-titulo">Tarjeta Principal</h2>
+                    <img src="../Imagenes/C4/Tarea/1.jpg" alt="Gato atrapado">
+                    <p class="tarjeta-texto">Descripción de la tarjeta principal</p>
+                    <a class="boton" href="../Clase-dos.html">Ver más</a>
+                </article>
+
+                <article class="tarjeta secundaria">
+                    <h2 class="tarjeta-titulo">Tarjeta Secundaria</h2>
+                    <img src="../Imagenes/C4/Tarea/2.jpg" alt="Gato ciclope">
+                    <p class="tarjeta-texto">Descripción de la tarjeta secundaria</p>
+                    <a class="boton" href="../Clase-dos.html">Ver más</a>
+                </article>
+
+                <article class="tarjeta terciaria">
+                    <h2 class="tarjeta-titulo">Tarjeta Terciaria</h2>
+                    <img src="../Imagenes/C4/Tarea/3.jpg" alt="Gato familia">
+                    <p class="tarjeta-texto">Descripción de la tarjeta terciaria</p>
+                    <a class="boton" href="../Clase-dos.html">Ver más</a>
+                </article>
+
+                <article class="tarjeta cuaternaria">
+                    <h2 class="tarjeta-titulo">Tarjeta Cuaternaria</h2>
+                    <img src="../Imagenes/C4/Tarea/4.jpg" alt="gato Kamehameha">
+                    <p class="tarjeta-texto">Descripción de la tarjeta cuaternaria</p>
+                    <a class="boton" href="../Clase-dos.html">Ver más</a>
+                </article>
+              
+                <article class="tarjeta quinaria">
+                    <h2 class="tarjeta-titulo">Tarjeta Quinaria</h2>
+                    <img src="../Imagenes/C4/Tarea/5.jpg" alt="Gato velón">
+                    <p class="tarjeta-texto">Descripción de la tarjeta quinaria</p>
+                    <a class="boton" href="../Clase-dos.html">Ver más</a>
+                </article>
+              </div>
+
+              <h4>3. Tres estructuras de página</h4>
+
+              <div class="estructura estructura-izq">
+                <div class="zona zona-cab">Cabecera</div>
+                <div class="zona zona-menu">Menú</div>
+                <div class="zona zona-img">Imagen</div>
+                <div class="zona zona-contenido">Contenido</div>
+                <div class="zona zona-pie">Pie</div>
+              </div>
+
+              <div class="estructura estructura-der">
+                <div class="zona zona-cab">Cabecera</div>
+                <div class="zona zona-contenido">Contenido</div>
+                <div class="zona zona-menu">Menú</div>
+                <div class="zona zona-pie">Pie</div>
+              </div>
+
+              <div class="estructura estructura-doble">
+                <div class="zona zona-menu">Menú izquierdo</div>
+                <div class="zona zona-cab">Cabecera</div>
+                <div class="zona zona-menu">Menú derecho</div>
+                <div class="zona zona-img">Imagen</div>
+                <div class="zona zona-contenido">Contenido</div>
+                <div class="zona zona-img">Imagen</div>
+                <div class="zona zona-pie">Pie</div>
+              </div>
+          </section>
+      </section>
+
+      <section id="variados">
+          <h3>Lección 9: sombras, bordes redondeados y hover</h3>
+            
+            <p><strong>box-shadow</strong> dibuja una sombra: desplazamiento-x desplazamiento-y desenfoque color.</p>
+              
+              <img src="../Imagenes/Biblioteca/Variados/Variados-RGBA.png" alt="Código CSS rgba">
+
+            <p>rgba(rojo, verde, azul, transparencia) es un color como rgb, con un cuarto valor entre 0 (invisible) y 1 (sólido).
+            Con negro y poca opacidad, la sombra se ve natural. Con desenfoque 0 (por ejemplo 6px 6px 0 navy), sale una sombra dura de estilo retro.</p>
+
+            <p><strong>border-radius</strong> ya lo conoces. Dos casos nuevos: 50% en un cuadrado da un círculo, y 999px en un rectángulo da una pastilla.
+
+            <p><strong>:hover</strong> es una pseudoclase: dice "cuando el mouse está encima". Se escribe pegada al selector: .boton:hover. Cuenta como una clase más a la hora de ganar una pelea de reglas.</p>
+
+            <p><strong>transition</strong> hace que un cambio se deslice en lugar de saltar. Imagina un regulador de luz contra un interruptor. En código, el mismo ejemplo:</p>
+
+              <img src="../Imagenes/Biblioteca/Variados/Variados-transition-hover.png" alt="Código CSS de transition y hover">
+
+            <p><strong>La regla clave:</strong> la transition va en la regla normal, no en :hover. Así anima al entrar y también al salir.</p>
+
+            <p><strong>transform</strong> mueve o cambia un elemento sin alterar la maqueta: translateY(-8px) lo sube 8 px, scale(1.1) lo agranda un 10%.</p>
+
+            <section class="clase-nueve">
+              <h3>Lección 9: sombras, bordes y hover</h3>
+
+              <h4>1. box-shadow</h4>
+              <div class="demo-fila">
+                <div class="caja-sombra sombra-suave">Suave</div>
+                <div class="caja-sombra sombra-fuerte">Fuerte</div>
+                <div class="caja-sombra sombra-color">De color</div>
+              </div>
+
+              <h4>2. border-radius</h4>
+              <div class="demo-fila">
+                <div class="forma redondeada">8px</div>
+                <div class="forma pastilla">pastilla</div>
+                <div class="forma circulo">50%</div>
+              </div>
+
+              <h4>3. hover y transition</h4>
+              <div class="demo-fila">
+                <article class="tarjeta tarjeta-hover">
+                  <h2 class="tarjeta-titulo">Tarjeta con hover</h2>
+                  <img src="../Imagenes/C2/Imagen-uno.jpg" alt="Imagen de ejemplo">
+                  <p class="tarjeta-texto">Pasa el mouse por encima.</p>
+                  <a class="boton" href="Lecciones/Tarjetas.html">Ver más</a>
+                </article>
+                <a class="boton-hover" href="Lecciones/Tarjetas.html">Pasa el mouse</a>
+              </div>
+          </section>
+
+          <section class="tarea-nueve">
+            <h3>Tarea 9</h3>
+            <div class="parte-uno">
+                <article class="tarjeta">
+                    <h2 class="tarjeta-titulo">Tarjeta Principal</h2>
+                    <img src="../Imagenes/C4/Tarea/1.jpg" alt="Gato atrapado">
+                    <p class="tarjeta-texto">Descripción de la tarjeta principal</p>
+                    <a class="boton" href="../Clase-dos.html">Ver más</a>
+                </article>
+                <a class="b-h" href="#">Tarjeta 1</a>
+            </div>
+
+            <div class="parte-dos">
+                <article class="tarjeta secundaria">
+                    <h2 class="tarjeta-titulo">Tarjeta Secundaria</h2>
+                    <img src="../Imagenes/C4/Tarea/2.jpg" alt="Gato ciclope">
+                    <p class="tarjeta-texto">Descripción de la tarjeta secundaria</p>
+                    <a class="boton" href="../Clase-dos.html">Ver más</a>
+                </article>
+                <a class="b-h" href="#">Tarjeta 2</a>
+            </div>
+
+            <div class="parte-tres">
+                <article class="tarjeta terciaria">
+                    <h2 class="tarjeta-titulo">Tarjeta Terciaria</h2>
+                    <img src="../Imagenes/C4/Tarea/3.jpg" alt="Gato familia">
+                    <p class="tarjeta-texto">Descripción de la tarjeta terciaria</p>
+                    <a class="boton" href="../Clase-dos.html">Ver más</a>
+                </article>
+                <a class="b-h" href="#">Tarjeta 3</a>
+            </div>
+          </section>
+      </section>
+
+      <section id="responsive">
+          <h3>Responsive</h3>
+
+          <p>La etiqueta <strong>viewport</strong> ya la tienes en cada <strong>&lt;head&gt;</strong> (&lt;meta name="<strong>viewport</strong>" ...&gt;).
+          Sin ella, el celular dibuja la página como si fuera un monitor y la encoge; con ella, usa su ancho real.</p>
+
+          <p><strong>Media queries</strong> Son reglas que solo se aplican si se cumple una condición de pantalla:</p>
+
+            <img src="../Imagenes/Biblioteca/Responsive/Responsive-media-queries.png" alt="Reglas de @media">
+
+          <p>Dos formas de hacerlo. <strong>Desktop-first</strong> (diseñas para PC y reduces con max-width, como arriba) o <strong>mobile-first</strong> (diseñas para celular y amplías con min-width).
+          Para aprender, usaremos max-width, que es más fácil de seguir.</p>
+
+          <p><strong>Puntos de corte comunes:</strong> 600 px (celular), 900 px (tableta).</p>
+
+          <section class="clase-diez">
+              <h3>Lección 10: responsive</h3>
+
+              <div class="barra-menu">
+                <a href="Principal.html">Inicio</a>
+                <a href="Lecciones.html">Lecciones</a>
+                <a href="Biblioteca.html">Biblioteca</a>
+              </div>
+
+              <div class="cuadricula-resp">
+                <div class="celda-resp">1</div>
+                <div class="celda-resp">2</div>
+                <div class="celda-resp">3</div>
+                <div class="celda-resp">4</div>
+              </div>
+          </section>
+
+          <section class="tarea-diez">
+            <h3>Tarea 10</h3>
+
+              <div class="estructura estructura-resp">
+                  <div class="zona zona-cab">Cabecera</div>
+                  <div class="zona zona-menu">Menú</div>
+                  <div class="zona zona-img">Imagen</div>
+                  <div class="zona zona-contenido">Contenido</div>
+                  <div class="zona zona-pie">Pie</div>
+              </div>
+
+          </section>
+      </section>
+
+      <section id="variables">
+          <h3>Variables CSS y Organización del código</h3>
+
+      </section>
+    </main>
+
+    <footer>
+        <p>Información...</p>
+    </footer>
+
+    <a href="#" class="boton-flotante">↑</a>
+  </body>
+</html>
