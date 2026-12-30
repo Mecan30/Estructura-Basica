@@ -1,0 +1,13 @@
+
+:root {
+  /* Tarjeta base */
+  --tarjeta-titulo: black;
+  --tarjeta-fondo: rgb(231, 223, 223);
+  --tarjeta-borde: black;
+  --texto-fondo: white;
+
+  /* Borón base */
+  --boton-fondo: #2563eb;
+  --boton-hover: #1d4ed8;
+  --boton-texto: #ffffff;
+}

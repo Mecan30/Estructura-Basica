@@ -1,0 +1,30 @@
+
+header, main, footer {
+  border: 0.1px solid black;
+  margin-bottom: 10px;
+  background-color: beige;
+}
+
+/*----- Componentes Del Cuerpo -----*/
+
+section {
+  border: 0.1px solid black;
+  margin-bottom: 10px;
+  background-color: rgb(164, 219, 219);
+  margin: 10px;
+
+  article {
+    grid: auto-fit;
+  }
+}
+
+.precio {
+  span {
+    border: 0.1px solid black;
+    border-radius: 8px;
+    padding: 4px;
+    align-self: center;
+  }
+  display: flex;
+}
+
