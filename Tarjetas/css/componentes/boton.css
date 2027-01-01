@@ -1,4 +1,6 @@
 
+/* Botón empleado en cada tarjerta (article) | index.html */
+
 .boton {
     margin: 10px;
     display: inline-block;
@@ -9,6 +11,8 @@
     border: none;
     border-radius: 6px;
     cursor: pointer;
+
+    box-shadow: 0 4px 12px var(--boton-sombra);
     transition: background-color 0.2s, transform 0.2s;
 }
 

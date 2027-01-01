@@ -1,13 +1,18 @@
 
+/* Variables empleadas en cada tarjeta | tarjetas.css */
+
 :root {
   /* Tarjeta base */
   --tarjeta-titulo: black;
   --tarjeta-fondo: rgb(231, 223, 223);
   --tarjeta-borde: black;
   --texto-fondo: white;
+  --tarjeta-sombra: rgba(0, 0, 0, 0.2);
+  --tarjeta-hover: rgba(0, 0, 0, 0.3);
 
-  /* Borón base */
+  /* Botón base */
   --boton-fondo: #2563eb;
   --boton-hover: #1d4ed8;
   --boton-texto: #ffffff;
+  --boton-sombra: rgba(0, 0, 0, 0.068);
 }

@@ -1,8 +1,14 @@
 
+/* parámetros de la tarjeta base y sus variantes | index.html */
+
 .tarjeta {
     border: 0.1px solid var(--tarjeta-borde);
     background-color: var(--tarjeta-fondo);
     margin: 10px;
+
+    box-sizing: border-box;
+    max-width: 100%;
+
 
     .tarjeta-titulo {
         color: var(--tarjeta-titulo);
@@ -14,10 +20,23 @@
         object-fit: cover;
     }
 
+    .imagen-guia {
+        object-fit: none;
+    }
+
     p {
         background-color: var(--texto-fondo);
         margin: 0;
         padding: 10px 5px;
+    }
+
+
+        box-shadow: 0 2px 6px var(--tarjeta-sombra);
+        transition: transform 0.2s, box-shadow 0.2s;
+
+    &:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 16px var(--tarjeta-hover);
     }
 }
 
@@ -33,10 +52,13 @@
     --tarjeta-fondo: rgb(202, 98, 98);
     --tarjeta-borde: blue;
     --texto-fondo: rgb(153, 126, 126);
+    --tarjeta-sombra: rgba(192, 204, 21, 0.2);
+    --tarjeta-hover: rgb(217, 231, 21);
   
     --boton-fondo: white;
     --boton-hover: rgb(61, 59, 59);
     --boton-texto: blue;
+    --boton-sombra: rgba(12, 146, 12, 0.76);
 
 }
 
@@ -45,10 +67,13 @@
     --tarjeta-fondo: gold;
     --tarjeta-borde: green;
     --texto-fondo: rgba(255, 0, 0, 0.438);
+    --tarjeta-sombra: rgba(204, 21, 21, 0.795);
+    --tarjeta-hover: rgba(39, 231, 21, 0.897);
   
     --boton-fondo: rgba(51, 255, 0, 0.582);
     --boton-hover: rgba(0, 0, 255, 0.5);
     --boton-texto: black;
+    --boton-sombra: rgba(146, 84, 12, 0.76);
 }
 
 .oscura {
@@ -56,10 +81,13 @@
     --tarjeta-fondo: rgba(0, 0, 0, 0.671);
     --tarjeta-borde: gold;
     --texto-fondo: white;
+    --tarjeta-sombra: rgba(204, 21, 21, 0.795);
+    --tarjeta-hover: rgba(39, 231, 21, 0.897);
   
     --boton-fondo: rgba(51, 255, 0, 0.582);
     --boton-hover: yellow;
     --boton-texto: black;
+    --boton-sombra: rgba(146, 84, 12, 0.76);
 }
 
 .perfil {
@@ -67,10 +95,13 @@
     --tarjeta-fondo: gold;
     --tarjeta-borde: green;
     --texto-fondo: rgba(255, 0, 0, 0.438);
+    --tarjeta-sombra: rgba(204, 21, 21, 0.795);
+    --tarjeta-hover: rgba(39, 231, 21, 0.897);
   
     --boton-fondo: rgba(51, 255, 0, 0.582);
     --boton-hover: rgba(0, 0, 255, 0.5);
     --boton-texto: black;
+    --boton-sombra: rgba(146, 84, 12, 0.76);
 
     img {
         width: 100%;
@@ -79,35 +110,77 @@
     }
 }
 
+/* 1. Regla AFUERA de .horizontal: expande el <section> a 2 columnas */
+@media (min-width: 600px) {
+    .padre > section:has(.horizontal) {
+        grid-column: span 2;
+        box-sizing: border-box;
+    }
+}
+
+/* 2. Estilos propios de la tarjeta horizontal */
 .horizontal {
     --tarjeta-titulo: beige;
     --tarjeta-fondo: green;
     --tarjeta-borde: red;
     --texto-fondo: white;
+    --tarjeta-sombra: rgba(204, 21, 21, 0.795);
+    --tarjeta-hover: rgba(39, 231, 21, 0.897);
   
     --boton-fondo: white;
     --boton-hover: blue;
     --boton-texto: red;
+    --boton-sombra: rgba(146, 84, 12, 0.76);
 
-    grid-column: span 2; 
-    max-width: 600px; 
+    box-sizing: border-box;
+    width: auto;          /* Se adapta al espacio libre del section incluso si hay margin */
+    max-width: 100%;      /* Nunca supera el borde negro del padre */
+    min-width: 0;         
     
+    display: flex;
+    flex-direction: column;   /* celular: imagen arriba, texto abajo */
+
+
     img {
         width: 100%;
-        aspect-ratio: 16 / 9; 
+        aspect-ratio: 16 / 9; /* en celular, imagen panorámica */
         object-fit: cover;
+        display: block;
+    }
+
+    .horizontal-texto {
+        flex: 1;              /* el texto toma el espacio restante */
+        min-width: 0;
+    }
+
+    /* En escritorio: pone imagen y texto lado a lado */
+    @media (min-width: 600px) {
+        flex-direction: row;
+
+        .horizontal-imagen {
+            flex: 0 0 40%;    /* la imagen ocupa 40% fijo */
+        }
+
+        img {
+            height: 100%;     /* llena el alto de la tarjeta */
+            aspect-ratio: auto;
+        }
     }
 }
+
 
 .producto {
     --tarjeta-titulo: red;
     --tarjeta-fondo: rgb(92, 92, 224);
     --tarjeta-borde: gold;
     --texto-fondo: red;
+    --tarjeta-sombra: rgba(204, 21, 21, 0.795);
+    --tarjeta-hover: rgba(39, 231, 21, 0.897);
   
     --boton-fondo: beige;
     --boton-hover: rgb(236, 160, 160);
     --boton-texto: red;
+    --boton-sombra: rgba(146, 84, 12, 0.76);
 
     span {
         background-color: azure;
@@ -117,13 +190,16 @@
 
 .minimalista {
     --tarjeta-titulo: black;
-    --tarjeta-fondo: none;
+    --tarjeta-fondo: transparent;
     --tarjeta-borde: black;
-    --texto-fondo: none;
+    --texto-fondo: transparent;
+    --tarjeta-sombra: rgba(204, 21, 21, 0.795);
+    --tarjeta-hover: rgba(39, 231, 21, 0.897);
   
     --boton-fondo: rgb(56, 56, 189);
     --boton-hover: blue;
     --boton-texto: white;
+    --boton-sombra: rgba(146, 84, 12, 0.76);
 }
 
 .propia {
@@ -131,8 +207,11 @@
     --tarjeta-fondo: rgb(0, 174, 255);
     --tarjeta-borde: rgb(119, 0, 255);
     --texto-fondo: rgb(228, 161, 161);
+    --tarjeta-sombra: rgba(204, 21, 21, 0.795);
+    --tarjeta-hover: rgba(39, 231, 21, 0.897);
   
     --boton-fondo: red;
     --boton-hover: rgb(255, 187, 0);
     --boton-texto: rgb(255, 255, 255);
+    --boton-sombra: rgba(146, 84, 12, 0.76);
 }
