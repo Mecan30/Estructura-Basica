@@ -13,9 +13,9 @@ section {
   background-color: rgb(164, 219, 219);
   margin: 10px;
 
-  article {
-    grid: auto-fit;
-  }
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  align-items: start;
 }
 
 .precio {

@@ -8,6 +8,12 @@
         color: var(--tarjeta-titulo);
     }
 
+    img {
+        width: 100%;
+        aspect-ratio: 4 / 5;
+        object-fit: cover;
+    }
+
     p {
         background-color: var(--texto-fondo);
         margin: 0;
@@ -67,20 +73,66 @@
     --boton-texto: black;
 
     img {
-        height: 480px;
-        width: 480px;
-        object-fit: cover;
+        width: 100%;
+        aspect-ratio: 1 / 1;
         border-radius: 50%;
     }
 }
 
-/* 
-    --tarjeta-titulo: ;
-    --tarjeta-fondo: ;
-    --tarjeta-borde: ;
-    --texto-fondo: ;
+.horizontal {
+    --tarjeta-titulo: beige;
+    --tarjeta-fondo: green;
+    --tarjeta-borde: red;
+    --texto-fondo: white;
   
-    --boton-fondo: ;
-    --boton-hover: ;
-    --boton-texto: ;
-*/
+    --boton-fondo: white;
+    --boton-hover: blue;
+    --boton-texto: red;
+
+    grid-column: span 2; 
+    max-width: 600px; 
+    
+    img {
+        width: 100%;
+        aspect-ratio: 16 / 9; 
+        object-fit: cover;
+    }
+}
+
+.producto {
+    --tarjeta-titulo: red;
+    --tarjeta-fondo: rgb(92, 92, 224);
+    --tarjeta-borde: gold;
+    --texto-fondo: red;
+  
+    --boton-fondo: beige;
+    --boton-hover: rgb(236, 160, 160);
+    --boton-texto: red;
+
+    span {
+        background-color: azure;
+        color:rgba(255, 0, 0, 0.438)
+    }
+}
+
+.minimalista {
+    --tarjeta-titulo: black;
+    --tarjeta-fondo: none;
+    --tarjeta-borde: black;
+    --texto-fondo: none;
+  
+    --boton-fondo: rgb(56, 56, 189);
+    --boton-hover: blue;
+    --boton-texto: white;
+}
+
+.propia {
+    --tarjeta-titulo: rgb(32, 241, 144);
+    --tarjeta-fondo: rgb(0, 174, 255);
+    --tarjeta-borde: rgb(119, 0, 255);
+    --texto-fondo: rgb(228, 161, 161);
+  
+    --boton-fondo: red;
+    --boton-hover: rgb(255, 187, 0);
+    --boton-texto: rgb(255, 255, 255);
+}
